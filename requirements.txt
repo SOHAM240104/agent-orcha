@@ -1,0 +1,10 @@
+streamlit
+openai
+pydantic
+faiss-cpu
+duckduckgo-search
+ddgs
+PyPDF2
+python-dotenv
+docling
+crawl4ai

@@ -1,0 +1,3194 @@
+{
+  "texts": [
+    {
+      "id": "text-1",
+      "text": "fourth EDItION"
+    },
+    {
+      "id": "text-2",
+      "text": "Critical Thinking"
+    },
+    {
+      "id": "text-3",
+      "text": "A student ' s Introduction"
+    },
+    {
+      "id": "text-4",
+      "text": "Bassham I Irwin I Nardone I Wallace"
+    },
+    {
+      "id": "text-5",
+      "text": "CRITICAL THINKING A STUDENT'S INTRODUCTION"
+    },
+    {
+      "id": "text-6",
+      "text": "FOURTH EDITION"
+    },
+    {
+      "id": "text-7",
+      "text": "Gregory   Bassham William   Irwin Henry   Nardone James   M.   Wallace King's College"
+    },
+    {
+      "id": "text-8",
+      "text": "TM"
+    },
+    {
+      "id": "text-9",
+      "text": "Connect"
+    },
+    {
+      "id": "text-10",
+      "text": "TM"
+    },
+    {
+      "id": "text-11",
+      "text": "Published by McGraw-Hill, an imprint of The McGraw-Hill Companies, Inc., 1221 Avenue of the Americas, New York, NY 10020. Copyright © 2011, 2008, 2005, 2002. All rights reserved. No part of this publication may be reproduced or distributed in any form or by any means, or stored in a database or retrieval system, without the prior written consent of The McGraw-Hill Companies, Inc., including, but not limited to, in any network or other electronic storage or transmission, or broadcast for distance learning."
+    },
+    {
+      "id": "text-12",
+      "text": "This book is printed on acid-free paper."
+    },
+    {
+      "id": "text-13",
+      "text": "1 2 3 4 5 6 7 8 9 0 DOC/DOC 0"
+    },
+    {
+      "id": "text-14",
+      "text": "ISBN:"
+    },
+    {
+      "id": "text-15",
+      "text": "978-0-07-340743-2"
+    },
+    {
+      "id": "text-16",
+      "text": "MHID:"
+    },
+    {
+      "id": "text-17",
+      "text": "0-07-340743-7"
+    },
+    {
+      "id": "text-18",
+      "text": "Vice President, Editorial: Michael Ryan"
+    },
+    {
+      "id": "text-19",
+      "text": "Director, Editorial: Beth"
+    },
+    {
+      "id": "text-20",
+      "text": "Mejia"
+    },
+    {
+      "id": "text-21",
+      "text": "Sponsoring Editor:"
+    },
+    {
+      "id": "text-22",
+      "text": "Mark Georgiev"
+    },
+    {
+      "id": "text-23",
+      "text": "Marketing Manager:"
+    },
+    {
+      "id": "text-24",
+      "text": "Pam Cooper"
+    },
+    {
+      "id": "text-25",
+      "text": "Managing Editor:"
+    },
+    {
+      "id": "text-26",
+      "text": "Nicole Bridge"
+    },
+    {
+      "id": "text-27",
+      "text": "Developmental Editor:"
+    },
+    {
+      "id": "text-28",
+      "text": "Phil Butcher"
+    },
+    {
+      "id": "text-29",
+      "text": "Project Manager:"
+    },
+    {
+      "id": "text-30",
+      "text": "Lindsay Burt"
+    },
+    {
+      "id": "text-31",
+      "text": "Manuscript Editor:"
+    },
+    {
+      "id": "text-32",
+      "text": "Maura P. Brown"
+    },
+    {
+      "id": "text-33",
+      "text": "Design Manager:"
+    },
+    {
+      "id": "text-34",
+      "text": "Margarite Reynolds"
+    },
+    {
+      "id": "text-35",
+      "text": "Cover Designer:"
+    },
+    {
+      "id": "text-36",
+      "text": "Laurie Entringer"
+    },
+    {
+      "id": "text-37",
+      "text": "Production Supervisor: Louis Swaim"
+    },
+    {
+      "id": "text-38",
+      "text": "Composition:"
+    },
+    {
+      "id": "text-39",
+      "text": "11/12.5 Bembo by MPS Limited, A Macmillan Company"
+    },
+    {
+      "id": "text-40",
+      "text": "Printing: 45# New Era Matte, R. R. Donnelley & Sons"
+    },
+    {
+      "id": "text-41",
+      "text": "Cover Image: © Brand X/JupiterImages"
+    },
+    {
+      "id": "text-42",
+      "text": "Credits: The credits section for this book begins on page C-1 and is considered an extension of the copyright page."
+    },
+    {
+      "id": "text-43",
+      "text": "Library of Congress Cataloging-in-Publication Data"
+    },
+    {
+      "id": "text-44",
+      "text": "Critical thinking : a student's introduction / Gregory Bassham . . . [et al.].-4th ed."
+    },
+    {
+      "id": "text-45",
+      "text": "p. cm."
+    },
+    {
+      "id": "text-46",
+      "text": "Includes bibliographical references and index."
+    },
+    {
+      "id": "text-47",
+      "text": "ISBN 978-0-07-340743-2 (alk. paper)"
+    },
+    {
+      "id": "text-48",
+      "text": "1. Critical thinking-Textbooks."
+    },
+    {
+      "id": "text-49",
+      "text": "I. Bassham, Gregory, 1959-"
+    },
+    {
+      "id": "text-50",
+      "text": "B809.2.C745 2010"
+    },
+    {
+      "id": "text-51",
+      "text": "160-dc22"
+    },
+    {
+      "id": "text-52",
+      "text": "2009034761"
+    },
+    {
+      "id": "text-53",
+      "text": "The Internet addresses listed in the text were accurate at the time of publication. The inclusion of a Web site does not indicate an endorsement by the authors or McGraw-Hill, and McGraw-Hill does not guarantee the accuracy of the information presented at these sites."
+    },
+    {
+      "id": "text-54",
+      "text": "www.mhhe.com"
+    },
+    {
+      "id": "text-55",
+      "text": "For Enrico, Eric, Nicole, Dylan, Catherine, Daniel, and Kate"
+    },
+    {
+      "id": "text-56",
+      "text": "CONTENTS"
+    },
+    {
+      "id": "text-57",
+      "text": "CONTENTS"
+    },
+    {
+      "id": "text-58",
+      "text": "A Word to Students xi"
+    },
+    {
+      "id": "text-59",
+      "text": "Preface xiii"
+    },
+    {
+      "id": "text-60",
+      "text": "CHAPTER 1    Introduction to Critical Thinking    1"
+    },
+    {
+      "id": "text-61",
+      "text": "What Is Critical Thinking?    1 Critical Thinking Standards    2 Clarity 2 Precision 2 Accuracy 3 Relevance 3 Consistency 4 Logical Correctness 5 Completeness 6 Fairness 6 The Benefits of Critical Thinking    7 Critical Thinking in the Classroom 7 Critical Thinking in the Workplace 9 Critical Thinking in Life 9 Barriers to Critical Thinking    10 Egocentrism 11 Sociocentrism 13 Unwarranted Assumptions and Stereotypes 16 Relativistic Thinking 19 Wishful Thinking 24 Characteristics of a Critical Thinker    25"
+    },
+    {
+      "id": "text-62",
+      "text": "v"
+    },
+    {
+      "id": "text-63",
+      "text": "vi"
+    },
+    {
+      "id": "text-64",
+      "text": "Contents"
+    },
+    {
+      "id": "text-65",
+      "text": "CHAPTER 2    Recognizing Arguments    29"
+    },
+    {
+      "id": "text-66",
+      "text": "What Is an Argument?    29"
+    },
+    {
+      "id": "text-67",
+      "text": "Identifying Premises and Conclusions    33"
+    },
+    {
+      "id": "text-68",
+      "text": "What Is Not an Argument?    40"
+    },
+    {
+      "id": "text-69",
+      "text": "Reports 40"
+    },
+    {
+      "id": "text-70",
+      "text": "Unsupported Assertions 41 Conditional Statements 41 Illustrations 43 Explanations 43"
+    },
+    {
+      "id": "text-71",
+      "text": "CHAPTER 3    Basic Logical Concepts    53"
+    },
+    {
+      "id": "text-72",
+      "text": "Deduction and Induction    53 How Can We Tell Whether an Argument Is Deductive or Inductive?    56 The Indicator Word Test 57 The Strict Necessity Test 58 The Common Pattern Test 58 The Principle of Charity Test 59 Exceptions to the Strict Necessity Test 61 Common Patterns of Deductive Reasoning    62 Hypothetical Syllogism 62 Categorical Syllogism 65 Argument by Elimination 66 Argument Based on Mathematics 66 Argument from Defi  nition 67 Common Patterns of Inductive Reasoning    67 Inductive Generalization 68 Predictive Argument 68 Argument from Authority 69 Causal Argument 69 Statistical Argument 70 Argument from Analogy 70 Deductive Validity    73 Inductive Strength    77"
+    },
+    {
+      "id": "text-73",
+      "text": "CHAPTER 4    Language    86"
+    },
+    {
+      "id": "text-74",
+      "text": "Finding the Right Words: The Need for Precision    86"
+    },
+    {
+      "id": "text-75",
+      "text": "Vagueness 87 Overgenerality 88 Ambiguity 89"
+    },
+    {
+      "id": "text-76",
+      "text": "Contents"
+    },
+    {
+      "id": "text-77",
+      "text": "vii"
+    },
+    {
+      "id": "text-78",
+      "text": "The Importance of Precise Definitions    93"
+    },
+    {
+      "id": "text-79",
+      "text": "Types of Defi  nitions 95"
+    },
+    {
+      "id": "text-80",
+      "text": "Strategies for Defi  ning 97"
+    },
+    {
+      "id": "text-81",
+      "text": "Rules for Constructing Good Lexical Defi  nitions 100"
+    },
+    {
+      "id": "text-82",
+      "text": "Emotive Language: Slanting the Truth    107"
+    },
+    {
+      "id": "text-83",
+      "text": "The Emotive Power of Words 108"
+    },
+    {
+      "id": "text-84",
+      "text": "Euphemisms and Political Correctness    114"
+    },
+    {
+      "id": "text-85",
+      "text": "CHAPTER 5    Logical Fallacies-I    119"
+    },
+    {
+      "id": "text-86",
+      "text": "The Concept of Relevance    119"
+    },
+    {
+      "id": "text-87",
+      "text": "Fallacies of Relevance    121 Personal Attack (Ad Hominem) 122 Attacking the Motive 123 Look Who's Talking ( Tu Quoque) 124 Two Wrongs Make a Right 125 Scare Tactics 127 Appeal to Pity 128 Bandwagon Argument 128 Straw Man 129 Red Herring 130 Equivocation 131"
+    },
+    {
+      "id": "text-88",
+      "text": "Begging the Question 132"
+    },
+    {
+      "id": "text-89",
+      "text": "CHAPTER 6    Logical Fallacies-II    140"
+    },
+    {
+      "id": "text-90",
+      "text": "Fallacies of Insufficient Evidence    140 Inappropriate Appeal to Authority 140 Appeal to Ignorance 144 False Alternatives 145 Loaded Question 146 Questionable Cause 147 Hasty Generalization 149 Slippery Slope 150 Weak Analogy 151"
+    },
+    {
+      "id": "text-91",
+      "text": "Inconsistency 154"
+    },
+    {
+      "id": "text-92",
+      "text": "CHAPTER 7    Analyzing Arguments    164"
+    },
+    {
+      "id": "text-93",
+      "text": "Diagramming Short Arguments    164"
+    },
+    {
+      "id": "text-94",
+      "text": "Tips on Diagramming Arguments 169 Summarizing Longer Arguments    175 Paraphrasing 176"
+    },
+    {
+      "id": "text-95",
+      "text": "viii"
+    },
+    {
+      "id": "text-96",
+      "text": "Contents"
+    },
+    {
+      "id": "text-97",
+      "text": "Finding Missing Premises and Conclusions 180"
+    },
+    {
+      "id": "text-98",
+      "text": "Summarizing Extended Arguments 182"
+    },
+    {
+      "id": "text-99",
+      "text": "Common Mistakes to Avoid in Standardizing Arguments 187"
+    },
+    {
+      "id": "text-100",
+      "text": "Contents"
+    },
+    {
+      "id": "text-101",
+      "text": "ix"
+    },
+    {
+      "id": "text-102",
+      "text": "Evaluating Arguments from Analogy 305 Arguing by Analogy 312"
+    },
+    {
+      "id": "text-103",
+      "text": "Induction and Causal Arguments    313 Correlation and Cause 317"
+    },
+    {
+      "id": "text-104",
+      "text": "A Few Words about Probability    320"
+    },
+    {
+      "id": "text-105",
+      "text": "A Closer Look at a Priori Probability 322"
+    },
+    {
+      "id": "text-106",
+      "text": "CHAPTER 12      Finding, Evaluating, and Using Sources    330"
+    },
+    {
+      "id": "text-107",
+      "text": "Finding Sources    333 Refi  ning Your Search: Questions and Keywords 334 Directional Information 336 Informational Sources 338 Evaluating Sources    341 Content: Facts and Everything Else 342 The Author and the Publisher 347 The Audience 352 Evaluating Internet Sources 353 Taking Notes    361 Bibliographical Information 361 Content Notes: Quotes, Summaries, and Paraphrases 362 Using Sources    372 Acknowledging Sources 372 Incorporating Sources 376"
+    },
+    {
+      "id": "text-108",
+      "text": "CHAPTER 13    Writing Argumentative   Essays    382"
+    },
+    {
+      "id": "text-109",
+      "text": "Writing a Successful Argument    384 Before You Write    385 Know Yourself 385 Know Your Audience 386 Choose and Narrow Your Topic 390 Write a Sentence That Expresses Your Claim 393 Gather Ideas: Brainstorm and Research 394 Organize Your Ideas 400 Organize by Methods of Development 403 Writing the First Draft    406 Provide an Interesting Opening 407 Include a Thesis Statement 408 Develop Your Body Paragraphs 409 Provide a Satisfying Conclusion 410"
+    },
+    {
+      "id": "text-110",
+      "text": "x"
+    },
+    {
+      "id": "text-111",
+      "text": "Contents"
+    },
+    {
+      "id": "text-112",
+      "text": "After the First Draft    412 Read What You Have Written and Revise 412 Consider What You Have Not Written and Revise 412 Show Your Work 413 Edit Your Work 413 Hand It In 413 Sample Argumentative Essay 414"
+    },
+    {
+      "id": "text-113",
+      "text": "CHAPTER 14    Thinking Critically about the Media    425"
+    },
+    {
+      "id": "text-114",
+      "text": "The Mass Media    425 The News Media    426 The Importance of Context 426 Getting Us to Pay Attention: What Really Drives the Media    430 Keeping Our Interest: The News as Entertainment    432 How the Media Entertain Us 433 Slanting the News 441 Media Literacy    445 Advertising    447 What Ads Do 448 Defenses of Advertising 450 Criticisms of Advertising 450 Common Advertising Ploys 452"
+    },
+    {
+      "id": "text-115",
+      "text": "CHAPTER 15    Science and Pseudoscience    461"
+    },
+    {
+      "id": "text-116",
+      "text": "The Basic Pattern of Scientific Reasoning    461 The Limitations of Science    468"
+    },
+    {
+      "id": "text-117",
+      "text": "How to Distinguish Science from Pseudoscience    470"
+    },
+    {
+      "id": "text-118",
+      "text": "A Case Study in Pseudoscientific Thinking: Astrology    482"
+    },
+    {
+      "id": "text-119",
+      "text": "A-1"
+    },
+    {
+      "id": "text-120",
+      "text": "Appendix: Essays for Critical Analysis Notes N-1 Answers to Selected Exercises ANS-1 Credits C-1 Index I-1"
+    },
+    {
+      "id": "text-121",
+      "text": "A WORD TO STUDENTS"
+    },
+    {
+      "id": "text-122",
+      "text": "Let's be honest. Very few of your college textbooks will change your life. But this one truly can."
+    },
+    {
+      "id": "text-123",
+      "text": "This book will make you a better thinker. It will sharpen your mind, clarify your thoughts, and help you make smarter decisions."
+    },
+    {
+      "id": "text-124",
+      "text": "We'll teach you-step by step-how to analyze issues, reason logically, and argue effectively. With effort on your part, this book will hone the thinking and reasoning skills you need to succeed in college, in your career, and in life."
+    },
+    {
+      "id": "text-125",
+      "text": "Critical thinking is what college is all about. College is not about cramming students' heads with facts. It's about teaching students to think. And that's precisely what this book is designed to do. It will help you develop the skills and dispositions you need to become an independent, self-directed thinker and learner."
+    },
+    {
+      "id": "text-126",
+      "text": "Collectively, the four authors of this textbook have been teaching critical thinking for over 60 years. Teaching critical thinking is what we do. It's our passion. We've seen how critical thinking can change lives."
+    },
+    {
+      "id": "text-127",
+      "text": "But you'll only get out of this course what you put into it. Becoming a critical thinker is hard work. Sometimes working through this book will feel a little like boot camp. There's a reason for this: No pain, no gain. Becoming a master thinker means toning up your mental muscles and acquiring habits of careful, disciplined thinking. This requires effort, and practice ."
+    },
+    {
+      "id": "text-128",
+      "text": "That's why the heart of this textbook is the exercises. There are lots of these, and all have been carefully selected and class-tested. You need to do the exercises. As many as you can. (Or at least all that your instructor assigns.) Do the exercises, then check the answers at the back of the book. Practice. Make mistakes. Get feedback. And watch yourself improve. That's how you'll work the mental flab off and develop lasting habits of clear, rigorous thinking."
+    },
+    {
+      "id": "text-129",
+      "text": "Critical thinking is an adventure. Becoming mentally fit is hard work. And thinking independently can be a little scary at times. But in the end you'll be a smarter, stronger, more confident thinker."
+    },
+    {
+      "id": "text-130",
+      "text": "xi"
+    },
+    {
+      "id": "text-131",
+      "text": "PREFACE"
+    },
+    {
+      "id": "text-132",
+      "text": "PREFACE"
+    },
+    {
+      "id": "text-133",
+      "text": "Nothing is more powerful than reason."
+    },
+    {
+      "id": "text-134",
+      "text": "-Saint Augustine"
+    },
+    {
+      "id": "text-135",
+      "text": "The first edition of Critical Thinking: A Student's Introduction grew out of our conviction that a critical thinking text that works-that produces real, measurable  improvement  in  students'  critical  reasoning  skills-must  have two essential features:"
+    },
+    {
+      "id": "text-136",
+      "text": "   It must be a text that our increasingly gadget-oriented students actually read."
+    },
+    {
+      "id": "text-137",
+      "text": "   It must provide abundant, class-tested exercises that give students the practice they need to develop as maturing critical thinkers."
+    },
+    {
+      "id": "text-138",
+      "text": "In  revising Critical  Thinking:  A  Student's  Introduction for  this  edition, we've tried to remain faithful to this original vision. Many passages have been rewritten to make the book clearer and (we hope) more engaging and accessible. In addition, dozens of new exercises have been added to give students even more opportunities to hone their critical reasoning skills."
+    },
+    {
+      "id": "text-139",
+      "text": "OVERVIEW OF THE TEXT"
+    },
+    {
+      "id": "text-140",
+      "text": "Critical Thinking: A Student's Introduction is designed to provide a versatile and comprehensive introduction to critical thinking. The book is divided into seven major parts:"
+    },
+    {
+      "id": "text-141",
+      "text": "The Fundamentals: Chapters 1-3 introduce students to the basics of critical thinking in clear, reader-friendly language."
+    },
+    {
+      "id": "text-142",
+      "text": "Language: Chapter 4 discusses the uses and pitfalls of language, emphasizing the ways in which language is used to hinder clear, effective thinking."
+    },
+    {
+      "id": "text-143",
+      "text": "xiii"
+    },
+    {
+      "id": "text-144",
+      "text": "xiv"
+    },
+    {
+      "id": "text-145",
+      "text": "Preface"
+    },
+    {
+      "id": "text-146",
+      "text": "Fallacies: Chapters 5 and 6 teach students how to recognize and avoid twenty of the most common logical fallacies."
+    },
+    {
+      "id": "text-147",
+      "text": "Argument Analysis and Evaluation: Chapters 7 and 8 offer a clear, step-by-step introduction to the complex but essential skills of argument analysis and evaluation."
+    },
+    {
+      "id": "text-148",
+      "text": "Traditional Topics in Informal Logic: Chapters 9-11 offer a clear, simplified introduction to three traditional topics in informal logic: categorical logic, propositional logic, and inductive reasoning."
+    },
+    {
+      "id": "text-149",
+      "text": "Researching and Writing Argumentative Essays: Chapters 12 and 13 provide students with specific, detailed guidance in producing well-researched, properly documented, and well-written argumentative essays."
+    },
+    {
+      "id": "text-150",
+      "text": "Practical Applications: Chapters 14 and 15 invite students to apply what they have learned by reflecting critically on two areas in which un critical thinking is particularly common: the media (Chapter 14) and pseudoscience and the paranormal (Chapter 15)."
+    },
+    {
+      "id": "text-151",
+      "text": "The text can be taught in a variety of ways. For instructors who stress argument analysis and evaluation, we suggest Chapters 1-8. For instructors who emphasize informal logic, we recommend Chapters 1-6 and 9-11. For instructors who focus on writing, we suggest Chapters 1-6 and 12 and 13. And for instructors who stress practical applications of critical thinking, we recommend Chapters 1-6 and 14 and 15."
+    },
+    {
+      "id": "text-152",
+      "text": "STRENGTHS AND DISTINCTIVE FEATURES OF THE TEXT"
+    },
+    {
+      "id": "text-153",
+      "text": "There are a number of features that set this book apart from other critical thinking texts:"
+    },
+    {
+      "id": "text-154",
+      "text": "   A versatile, student-centered approach that covers all the basics of critical thinking-and more-in reader-friendly language"
+    },
+    {
+      "id": "text-155",
+      "text": "   An abundance of interesting (and often humorous or thoughtprovoking) classroom-tested exercises"
+    },
+    {
+      "id": "text-156",
+      "text": "   An emphasis on active, collaborative learning"
+    },
+    {
+      "id": "text-157",
+      "text": "   A strong focus on writing, with complete chapters on using and evaluating sources (Chapter 12) and writing argumentative essays (Chapter 13)"
+    },
+    {
+      "id": "text-158",
+      "text": "   An emphasis on real-world applications of critical thinking, with many examples taken from popular culture, and complete chapters on the media and pseudoscientific thinking"
+    },
+    {
+      "id": "text-159",
+      "text": "Preface"
+    },
+    {
+      "id": "text-160",
+      "text": "xv"
+    },
+    {
+      "id": "text-161",
+      "text": "   An extensive treatment of critical thinking standards, hindrances, and dispositions"
+    },
+    {
+      "id": "text-162",
+      "text": "   A clear and detailed discussion of the distinction between deductive and inductive reasoning"
+    },
+    {
+      "id": "text-163",
+      "text": "   An abundance of thought-provoking marginal quotes, as well as 'Critical Thinking Lapses'-outrageous errors in reasoning and thinking"
+    },
+    {
+      "id": "text-164",
+      "text": "   An Online Learning Center that includes detailed chapter summaries, tutorials, and quizzes on the Web at www.mhhe.com/bassham4e"
+    },
+    {
+      "id": "text-165",
+      "text": "   For the instructor, a password-protected, user-friendly Instructor's Manual that includes complete answer keys, teaching tips, sample tests and quizzes, and PowerPoint lecture notes"
+    },
+    {
+      "id": "text-166",
+      "text": "WHAT'S NEW TO THE FOURTH EDITION"
+    },
+    {
+      "id": "text-167",
+      "text": "In preparing this edition, we have benefited tremendously from suggestions from users and reviewers of previous editions. The major changes in this edition are these:"
+    },
+    {
+      "id": "text-168",
+      "text": "   A new Appendix has been added, featuring seven new essays for critical analysis."
+    },
+    {
+      "id": "text-169",
+      "text": "   A new chapter on critical reading is available to course adopters on the Instructor's part of the book's Web site."
+    },
+    {
+      "id": "text-170",
+      "text": "   Chapter 12 features an expanded and reorganized discussion of evaluating Internet sources."
+    },
+    {
+      "id": "text-171",
+      "text": "   A new sample critical essay has been added, and the sample argumentative essay has been substantially revised."
+    },
+    {
+      "id": "text-172",
+      "text": "   New readings have been added to Chapters 7 and 8."
+    },
+    {
+      "id": "text-173",
+      "text": "   Many new marginal quotes and boxed passages have been added."
+    },
+    {
+      "id": "text-174",
+      "text": "   Several chapters have been streamlined."
+    },
+    {
+      "id": "text-175",
+      "text": "   New and updated exercises and examples have been added throughout the book."
+    },
+    {
+      "id": "text-176",
+      "text": "   Both the Instructor's Manual and student online support resources have been updated and expanded."
+    },
+    {
+      "id": "text-177",
+      "text": "   A module on the counterexample method of proving invalidity has been added to the Instructor's Manual."
+    },
+    {
+      "id": "text-178",
+      "text": "xvi"
+    },
+    {
+      "id": "text-179",
+      "text": "Preface"
+    },
+    {
+      "id": "text-180",
+      "text": "ACKNOWLEDGMENTS"
+    },
+    {
+      "id": "text-181",
+      "text": "For valuable feedback leading to this fourth edition we wish to thank Chris Blakey (College of the Canyons), David Campbell (Humboldt State University), Arthur Hadley (Lincoln College of Technology), Brian Barnes (University of Louisville), Cecilia Mun (College of Southern Nevada), Dorcas Chung  (California  State  University-Sacramento),  Janet  Dumond  (King's College), and Robert Sessions (Kirkwood Community College). Our continued thanks to reviewers of the previous editions: Dan Barwick, David Bowen, James Brooks, Barbara Carlson, B. Steve Csaki, Rory Conces, David Detmer, Andrew Dzida, Thomson Faller, Barbara Forrest, Mary Elizabeth Gleason, Claude Gratton, Perry Hardison, Jann James, Leemon McHenry, Tom MacMillan, Marty Most, Nikolas Pappas, Christopher H. Pearson, Ted Schick, and Corin Sutherland."
+    },
+    {
+      "id": "text-182",
+      "text": "It  is  a  pleasure  to  pay  tribute  to  the  skilled  and  courteous  people  at McGraw-Hill  who  guided  us  through  the  production  process,  especially Phil Butcher, Lindsay Burt, Nicole Bridge, and David Blatty."
+    },
+    {
+      "id": "text-183",
+      "text": "Finally,  thanks  to  our  families  for  generously  giving  us  the  time  to write. Without their love and support, this new edition could never have been completed."
+    },
+    {
+      "id": "text-184",
+      "text": "CHAPTER 1"
+    },
+    {
+      "id": "text-185",
+      "text": "INTRODUCTION TO CRITICAL THINKING"
+    },
+    {
+      "id": "text-186",
+      "text": "This book is about the power of disciplined thinking. It's about learning to think for yourself and being your own person. It's about the personal empowerment and enrichment that result from learning to use your mind to its fullest potential. In short, it's about critical thinking."
+    },
+    {
+      "id": "text-187",
+      "text": "Critical thinking is what a college education is all about. In many high schools, the emphasis tends to be on  'lower-order thinking. ' Students are simply expected to passively absorb information and then repeat it back on tests. In college, by contrast, the emphasis is on fostering  'higher-order thinking': the active, intelligent evaluation of ideas and information. This doesn't mean that factual information and rote learning are ignored in college. But it is not the main goal of a college education to teach students what to think. The main goal is to teach students how to think -that is,  how to become independent, self-directed thinkers and learners."
+    },
+    {
+      "id": "text-188",
+      "text": "WHAT IS CRITICAL THINKING?"
+    },
+    {
+      "id": "text-189",
+      "text": "Often when we use the word critical we mean 'negative and fault-fi  nding.' This is the sense we have in mind, for example, when we complain about a parent or a friend who we think is unfairly critical of what we do or say. But critical also  means 'involving or exercising skilled judgment or observation.' In this sense critical thinking means thinking clearly and intelligently. More precisely, critical thinking is the general term given to a wide range of cognitive skills and intellectual dispositions needed to effectively identify, analyze, and evaluate arguments and truth claims; to discover and overcome personal preconceptions and biases; to formulate and present convincing reasons in support of conclusions; and to make reasonable, intelligent decisions about what to believe and what to do."
+    },
+    {
+      "id": "text-190",
+      "text": "Put somewhat differently , critical thinking is disciplined thinking governed by clear intellectual standards. Among the most important of these   intellectual"
+    },
+    {
+      "id": "text-191",
+      "text": "The function of education is to intensively and to teach one to think think critically. -Martin Luther King Jr."
+    },
+    {
+      "id": "text-192",
+      "text": "The purpose which runs through all other educational purposes-the common thread of education-is the development of the ability to think."
+    },
+    {
+      "id": "text-193",
+      "text": "-Educational Policies Commission"
+    },
+    {
+      "id": "text-194",
+      "text": "1"
+    },
+    {
+      "id": "text-195",
+      "text": "2"
+    },
+    {
+      "id": "text-196",
+      "text": "CHAPTER 1 Introduction to Critical Thinking"
+    },
+    {
+      "id": "text-197",
+      "text": "Everything that can be said can be said clearly. -Ludwig Wittgenstein"
+    },
+    {
+      "id": "text-198",
+      "text": "Confusion has its costs. -Crosby, Stills, and Nash"
+    },
+    {
+      "id": "text-199",
+      "text": "Clarity is not a mere embellishment of the intellect; it is the very heart of intellectual virtue. -Charles Larmore standards are clarity ,   precision,  accuracy ,  relevance,  consistency ,  logical correctness,  completeness, and fairness. 1 Let' s  begin  our introduction to critical thinking by looking briefl  y at each of these important critical thinking standards."
+    },
+    {
+      "id": "text-200",
+      "text": "CRITICAL THINKING STANDARDS Clarity"
+    },
+    {
+      "id": "text-201",
+      "text": "Before we can effectively evaluate a person's argument or claim, we need to understand clearly what he or she is saying. Unfortunately, that can be diffi  cult because people often fail to express themselves clearly. Sometimes this lack of clarity is due to laziness, carelessness, or a lack of skill. At other times it results from a misguided effort to appear clever, learned, or profound. Consider the following passage from philosopher Martin Heidegger's infl  uential but notoriously obscure book Being and  Time:"
+    },
+    {
+      "id": "text-202",
+      "text": "Temporality makes possible the unity of existence, facticity, and falling, and in this way constitutes primordially the totality of the structure of care. The items of care have not been pieced together cumulatively any more than temporality itself has been put together 'in the course of time' ['mit der Zeit'] out of the future, the having been, and the Present.  T emporality 'is' not an entity at all.  It is not, but it temporalizes itself.  .  .  .   T emporality temporalizes, and indeed it temporalizes possible ways of itself. These make possible the multiplicity of Dasein's modes of Being, and especially the basic possibility of authentic or inauthentic existence. 2"
+    },
+    {
+      "id": "text-203",
+      "text": "That may be profound, or it may be nonsense, or it may be both. Whatever exactly it is, it is quite needlessly obscure."
+    },
+    {
+      "id": "text-204",
+      "text": "As  William Strunk Jr. and E. B.  White remark in their classic The Elements of Style, '[M]uddiness is not merely a disturber of prose, it is also a destroyer of life, of hope: death on the highway caused by a badly worded road sign, heartbreak among lovers caused by a misplaced phrase in a well-intentioned letter. . .  . ' 3 Only by paying careful attention to language can we avoid such needless miscommunications and disappointments."
+    },
+    {
+      "id": "text-205",
+      "text": "Critical thinkers not only strive for clarity of language but also seek maximum clarity of thought. As self-help books constantly remind us, to achieve our personal goals in life we need a clear conception of our goals and priorities, a realistic grasp of our abilities, and a clear understanding of the problems and opportunities we face. Such self-understanding can be achieved only if we value and pursue clarity of thought."
+    },
+    {
+      "id": "text-206",
+      "text": "Precision"
+    },
+    {
+      "id": "text-207",
+      "text": "Detective  stories  contain  some  of  the  most  interesting  examples  of  critical thinking in fi  ction. The most famous fi  ctional sleuth is, of course, Sherlock Holmes, the immortal creation of British writer Sir Arthur Conan Doyle. In Doyle's  stories  Holmes  is  often  able  to  solve  complex  mysteries  when  the"
+    },
+    {
+      "id": "text-208",
+      "text": "Critical Thinking Standards"
+    },
+    {
+      "id": "text-209",
+      "text": "3"
+    },
+    {
+      "id": "text-210",
+      "text": "bungling detectives from Scotland  Yard haven't so much as a clue. What is the secret of his success? An extraordinary commitment to precision. First, by careful and highly trained observation, Holmes is able to discover clues that others have overlooked. Then, by a process of precise logical inference, he is able to reason from those clues to discover the solution to the mystery."
+    },
+    {
+      "id": "text-211",
+      "text": "Everyone  recognizes  the  importance  of  precision  in  specialized  fi  elds such as medicine, mathematics, architecture, and engineering. Critical thinkers also understand the importance of precise thinking in daily life. They understand that to cut through the confusions and uncertainties that surround many everyday problems and issues, it is often necessary to insist on precise answers to precise questions: What exactly is the problem we're facing? What exactly are the alternatives?  What exactly are the advantages and disadvantages of each alternative? Only when we habitually seek such precision are we truly critical thinkers."
+    },
+    {
+      "id": "text-212",
+      "text": "Accuracy"
+    },
+    {
+      "id": "text-213",
+      "text": "There is a well-known saying about computers: 'Garbage in, garbage out.' Simply put, this means that if you put bad information into a computer, bad information is exactly what you will get out of it. Much the same is true of human thinking. No matter how brilliant you may be, you're almost guaranteed to make bad decisions if your decisions are based on false information."
+    },
+    {
+      "id": "text-214",
+      "text": "A good example of this is provided by America's long and costly involvement in Vietnam. The policymakers who embroiled us in that confl  ict were not stupid. On the contrary, they were, in journalist David   Halberstam's oftquoted phrase, 'the best and the brightest' of their generation. Of course, the reasons for their repeated failures of judgment are complex and controversial; but much of the blame, historians agree, must be placed on false and inadequate information: ignorance of   Vietnamese history and culture, an exaggerated estimate of the strategic importance of   Vietnam and Southeast Asia, false assumptions about the degree of popular support in South Vietnam, unduly optimistic assessments of the 'progress' of the war, and so on. Had American policymakers taken greater pains to learn the truth about such matters, it is likely they would not have made the poor decisions they did."
+    },
+    {
+      "id": "text-215",
+      "text": "Critical  thinkers  don't  merely  value  the  truth;  they  have  a passion for accurate,  timely  information.  As  consumers,  citizens,  workers,  and  parents, they strive to make decisions that are as informed as possible. In the spirit of Socrates' famous statement that the unexamined life is not worth living, they never stop learning, growing, and inquiring."
+    },
+    {
+      "id": "text-216",
+      "text": "Relevance"
+    },
+    {
+      "id": "text-217",
+      "text": "Anyone who has ever sat through a boring school assembly or watched a mud-slinging  political  debate  can  appreciate  the  importance  of  staying focused  on  relevant  ideas  and  information. A  favorite  debaters'  trick  is  to try  to  distract  an  audience's  attention  by  raising  an  irrelevant  issue.  Even"
+    },
+    {
+      "id": "text-218",
+      "text": "Really valuable ideas can only be had at the price of close attention. -Charles S. Peirce"
+    },
+    {
+      "id": "text-219",
+      "text": "No one can navigate well through life without an accurate map by which to steer. Knowledge is the possession of such a map, and truth is what the map gives us, linking us to reality."
+    },
+    {
+      "id": "text-220",
+      "text": "-Tom Morris"
+    },
+    {
+      "id": "text-221",
+      "text": "4"
+    },
+    {
+      "id": "text-222",
+      "text": "CHAPTER 1 Introduction to Critical Thinking"
+    },
+    {
+      "id": "text-223",
+      "text": "No tedious and irrelevant discussion can be allowed; what is said should be pertinent."
+    },
+    {
+      "id": "text-224",
+      "text": "-Plato"
+    },
+    {
+      "id": "text-225",
+      "text": "The guiding principle of rational behavior is consistency."
+    },
+    {
+      "id": "text-226",
+      "text": "-Deborah J."
+    },
+    {
+      "id": "text-227",
+      "text": "Bennett"
+    },
+    {
+      "id": "text-228",
+      "text": "Abraham Lincoln wasn't above such tricks, as the following story told by his law partner   illustrates:"
+    },
+    {
+      "id": "text-229",
+      "text": "In a case where Judge [Stephen T.] Logan-always earnest and grave-opposed him, Lincoln created no little merriment by his reference to Logan's style of dress. He carried the surprise in store for the latter, till he reached his turn before the jury.   Addressing them, he said: 'Gentlemen, you must be careful and not permit yourselves to be overcome by the eloquence of counsel for the defense. Judge Logan, I know, is an effective lawyer. I have met him too often to doubt that; but shrewd and careful though he be, still he is sometimes wrong. Since this trial has begun I have discovered that, with all his caution and fastidiousness, he hasn't knowledge enough to put his shirt on right.' Logan turned red as crimson, but sure enough, Lincoln was correct, for the former had donned a new shirt, and by mistake had drawn it over his head with the pleated bosom behind. The general laugh which followed destroyed the effect of Logan's eloquence over the jury-the very point at which Lincoln aimed. 4"
+    },
+    {
+      "id": "text-230",
+      "text": "Lincoln's ploy was entertaining and succeeded in distracting the attention of the jury. Had the jurors been thinking critically, however, they would have realized that carelessness about one's attire has no logical relevance to the strength of one's arguments."
+    },
+    {
+      "id": "text-231",
+      "text": "Consistency"
+    },
+    {
+      "id": "text-232",
+      "text": "It is easy to see why consistency is essential to critical thinking. Logic tells us that if a person holds inconsistent beliefs, at least one of those beliefs must be false. Critical thinkers prize truth and so are constantly on the lookout for inconsistencies,  both in their own thinking and in the arguments and assertions of others."
+    },
+    {
+      "id": "text-233",
+      "text": "There are two kinds of inconsistency that we should avoid. One is logical inconsistency , which involves saying or believing inconsistent things (i.e., things that cannot both or all be true) about a particular matter. The other is practical inconsistency , which involves saying one thing and doing another."
+    },
+    {
+      "id": "text-234",
+      "text": "Sometimes people are fully aware that their words confl  ict with their deeds. The politician who cynically breaks her campaign promises once she takes offi  ce, the  TV evangelist caught in an extramarital affair, the drug counselor arrested for peddling drugs-such people are hypocrites pure and simple. From a critical thinking point of view, such examples are not especially interesting. As a rule, they involve failures of character to a greater degree than they do failures of critical reasoning."
+    },
+    {
+      "id": "text-235",
+      "text": "More interesting from a critical thinking standpoint are cases in which people are not fully aware that their words confl  ict with their deeds. Such cases highlight  an  important  lesson  of  critical  thinking:  that  human  beings  often display a remarkable capacity for self-deception. Author Harold Kushner cites an all-too-typical example:"
+    },
+    {
+      "id": "text-236",
+      "text": "Ask the average person which is more important to him, making money or being devoted to his family, and virtually everyone will answer family without hesitation.  But  watch  how  the  average  person  actually  lives  out  his  life.  See"
+    },
+    {
+      "id": "text-237",
+      "text": "Critical Thinking Standards"
+    },
+    {
+      "id": "text-238",
+      "text": "5"
+    },
+    {
+      "id": "text-239",
+      "text": "Speaking of Inconsistency . . ."
+    },
+    {
+      "id": "text-240",
+      "text": "Philosophy  professor  Kenneth  R.  Merrill offers  the  following  tongue-in-cheek  advice for writers. What kind of inconsistency does Merrill commit?"
+    },
+    {
+      "id": "text-241",
+      "text": "   Watch your spelling. Writters who mispele  a  lott  of  words  are  propperly  reguarded as iliterate."
+    },
+    {
+      "id": "text-242",
+      "text": "   Don ' t  forget  the  apostrophe  where  its needed,  but  don ' t  stick  it  in  where theres no need for it. A writers reputation hangs on such trif le ' s."
+    },
+    {
+      "id": "text-243",
+      "text": "   Don't exaggerate. Overstatement always causes infi  nite harm."
+    },
+    {
+      "id": "text-244",
+      "text": "   Beware of the dangling participle. Forgetting this admonition, infelicitous phrases creep into our writing."
+    },
+    {
+      "id": "text-245",
+      "text": "   Clichés should be avoided like the plague.  However,  hackneyed  language is  not  likely  to  be  a  problem  for  the writer who, since he was knee-high to a grasshopper, has built a better mouse-"
+    },
+    {
+      "id": "text-246",
+      "text": "trap  and  has  kept  his  shoulder  to  the wheel."
+    },
+    {
+      "id": "text-247",
+      "text": "   Keep your language simple. Eschew sesquipedalian locutions and fustian rhetoric. Stay clear of the crepuscular-nay, tenebrifi  c and fuliginous-regions of orotund sonorities."
+    },
+    {
+      "id": "text-248",
+      "text": "   Avoid vogue words. Hopefully, the writer will  remember that her words basically impact the reader at the dynamic interface of creative thought and action. To be viable, the writer's parameters must enable her to engage the knowledgeable reader in a meaningful dialogueespecially  at  this  point  in  time,  when people tend to prioritize their priorities optimally."
+    },
+    {
+      "id": "text-249",
+      "text": "   Avoid profane or abusive language. It is a damned outrage how many knuckledragging  slobs  vilify  people  they  disagree with. 5"
+    },
+    {
+      "id": "text-250",
+      "text": "where he really invests his time and energy, and he will give away the fact that he really does not live by what he says he believes. He has let himself be persuaded that if he leaves for work earlier in the morning and comes home more tired at night, he is proving how devoted he is to his family by expending himself to provide them with all the things they have seen advertised. 6"
+    },
+    {
+      "id": "text-251",
+      "text": "Critical thinking helps us become aware of such unconscious practical inconsistencies, allowing us to deal with them on a conscious and rational basis."
+    },
+    {
+      "id": "text-252",
+      "text": "It is also common, of course, for people to unknowingly hold inconsistent beliefs about a particular subject. In fact, as Socrates pointed out long ago, such unconscious logical inconsistency is far more common than most people suspect. As we shall see, for example, many today claim that 'morality is relative, '  while holding a variety of views that imply that it is not relative. Critical thinking helps us recognize such logical inconsistencies or, still better, avoid them altogether."
+    },
+    {
+      "id": "text-253",
+      "text": "Logical Correctness"
+    },
+    {
+      "id": "text-254",
+      "text": "To think logically is to reason correctly-that is, to draw well-founded conclusions from the beliefs we hold. T o think critically we need accurate and wellsupported beliefs. But, just as important, we need to be able to reason from those"
+    },
+    {
+      "id": "text-255",
+      "text": "There is a difference between knowing the path and walking the path."
+    },
+    {
+      "id": "text-256",
+      "text": "-Morpheus, in The Matrix"
+    },
+    {
+      "id": "text-257",
+      "text": "Intelligence means a person who can see implications and arrive at conclusions."
+    },
+    {
+      "id": "text-258",
+      "text": "-Talmud"
+    },
+    {
+      "id": "text-259",
+      "text": "6"
+    },
+    {
+      "id": "text-260",
+      "text": "CHAPTER 1"
+    },
+    {
+      "id": "text-261",
+      "text": "Introduction to Critical Thinking"
+    },
+    {
+      "id": "text-262",
+      "text": "Man is the Reasoning Animal. Such is the claim. I think it is open to dispute. Indeed, my experiments have proven to me that he is the Unreasoning Animal. Note his history. . . . His record is the fantastic record of a maniac."
+    },
+    {
+      "id": "text-263",
+      "text": "-Mark Twain"
+    },
+    {
+      "id": "text-264",
+      "text": "It is only when there is completeness and exhaustiveness that there is scholarship."
+    },
+    {
+      "id": "text-265",
+      "text": "-Hsün Tzu"
+    },
+    {
+      "id": "text-266",
+      "text": "It is not much good thinking of a thing unless you think it out. -H. G. Wells"
+    },
+    {
+      "id": "text-267",
+      "text": "Critical Thinking Lapse"
+    },
+    {
+      "id": "text-268",
+      "text": "The human race are masters of the ridiculous. There was actually a story in our newspaper of a man who was bitten on the tongue while kissing a rattlesnake. He decided to try a nonscientifi  c remedy he heard about to counteract a snakebite. So he wired his mouth to a pickup truck battery and tried to jump-start his tongue. It knocked him out and he ended up in the hospital, where he lost part of his tongue and one lip. 7"
+    },
+    {
+      "id": "text-269",
+      "text": "beliefs to conclusions that logically follow from them. Unfortunately, illogical thinking is all too common in human affairs. Bertrand Russell, in his classic essay 'An Outline of Intellectual Rubbish, ' provides an amusing example:"
+    },
+    {
+      "id": "text-270",
+      "text": "I  am  sometimes  shocked  by  the  blasphemies  of  those  who  think  themselves pious-for instance, the nuns who never take a bath without wearing a bathrobe all the time. When asked why, since no man can see them, they reply: 'Oh, but you forget the good God.' Apparently they conceive of the deity as a Peeping Tom, whose omnipotence enables Him to see through bathroom walls, but who is foiled by bathrobes.  This view strikes me as curious. 8"
+    },
+    {
+      "id": "text-271",
+      "text": "As Russell observes, from the proposition"
+    },
+    {
+      "id": "text-272",
+      "text": " God sees everything."
+    },
+    {
+      "id": "text-273",
+      "text": "the pious nuns correctly drew the conclusion"
+    },
+    {
+      "id": "text-274",
+      "text": " God sees through bathroom walls."
+    },
+    {
+      "id": "text-275",
+      "text": "However, they failed to draw the equally obvious conclusion that"
+    },
+    {
+      "id": "text-276",
+      "text": " God sees through bathrobes."
+    },
+    {
+      "id": "text-277",
+      "text": "Such illogic is, indeed, curious-but not, alas, uncommon."
+    },
+    {
+      "id": "text-278",
+      "text": "Completeness"
+    },
+    {
+      "id": "text-279",
+      "text": "In most contexts, we rightly prefer deep and complete thinking to shallow and superfi  cial thinking.  Thus, we justly condemn slipshod criminal investigations, hasty  jury  deliberations,  superfi  cial  news  stories,  sketchy  driving  directions, and snap medical diagnoses. Of course, there are times when it is impossible or inappropriate to discuss an issue in depth; no one would expect, for example, a thorough and wide-ranging discussion of the ethics of human genetic research in a short newspaper editorial. Generally speaking, however, thinking is better when it is deep rather than shallow, thorough rather than superfi  cial."
+    },
+    {
+      "id": "text-280",
+      "text": "Fairness"
+    },
+    {
+      "id": "text-281",
+      "text": "Finally,  critical  thinking  demands  that  our  thinking  be  fair-that  is,  openminded, impartial, and free of distorting biases and preconceptions.  That can be very diffi  cult to achieve. Even the most superfi  cial acquaintance with history and the social sciences tells us that people are often strongly disposed to resist"
+    },
+    {
+      "id": "text-282",
+      "text": "The Benefi  ts of Critical Thinking"
+    },
+    {
+      "id": "text-283",
+      "text": "7"
+    },
+    {
+      "id": "text-284",
+      "text": "unfamiliar  ideas,  to  prejudge  issues,  to  stereotype  outsiders,  and  to  identify truth with their own self-interest or the interests of their nation or group. It is probably unrealistic to suppose that our thinking could ever be completely free  of  biases  and  preconceptions;  to  some  extent  we  all  perceive  reality  in ways that are powerfully shaped by our individual life experiences and cultural backgrounds. But as diffi  cult as it may be to achieve, basic fair-mindedness is clearly an essential attribute of a critical thinker."
+    },
+    {
+      "id": "text-285",
+      "text": "EXERCISE 1.1"
+    },
+    {
+      "id": "text-286",
+      "text": "I.   Break into groups of four or fi  ve. Choose one member of your group to take notes and be the group reporter. Discuss your education up to this point. To what extent has your education prepared you to think clearly, precisely, accurately, logically , and so forth? Have you ever known a person (e.g., a teacher or a parent) who strongly modeled the critical thinking standards discussed in this section? If so, how did he or she do that?"
+    },
+    {
+      "id": "text-287",
+      "text": "II.  Have you ever been guilty of either practical inconsistency (saying one thing and doing another) or logical inconsistency (believing inconsistent things about a particular topic or issue)? In small groups think of examples either from your own experience or from that of someone you know. Be prepared to share your examples with the class as a whole."
+    },
+    {
+      "id": "text-288",
+      "text": "THE BENEFITS OF CRITICAL THINKING"
+    },
+    {
+      "id": "text-289",
+      "text": "Having  looked  at  some  of  the  key  intellectual  standards  governing  critical reasoning (clarity, precision, and so forth), let's now consider more specifi  cally what you can expect to gain from a course in critical thinking."
+    },
+    {
+      "id": "text-290",
+      "text": "Critical Thinking in the Classroom"
+    },
+    {
+      "id": "text-291",
+      "text": "When they fi  rst enter college, students are sometimes surprised to discover that  their  professors  seem  less  interested  in  how  they  got  their  beliefs  than they are in whether those beliefs can withstand critical scrutiny. In college the focus is on higher-order thinking: the active, intelligent evaluation of ideas and information. For this reason critical thinking plays a vital role throughout the college curriculum."
+    },
+    {
+      "id": "text-292",
+      "text": "In a critical thinking course, students learn a variety of skills that can greatly improve their classroom performance. These skills include"
+    },
+    {
+      "id": "text-293",
+      "text": "   understanding the arguments and beliefs of others"
+    },
+    {
+      "id": "text-294",
+      "text": "   critically evaluating those arguments and beliefs"
+    },
+    {
+      "id": "text-295",
+      "text": "   developing and defending one's own well-supported arguments and beliefs"
+    },
+    {
+      "id": "text-296",
+      "text": "Let's look briefl  y at each of these three skills."
+    },
+    {
+      "id": "text-297",
+      "text": "Closed-  mindedness means premature intellectual old age."
+    },
+    {
+      "id": "text-298",
+      "text": "-John Dewey"
+    },
+    {
+      "id": "text-299",
+      "text": "The main aim of education is practical and refl  ective judgment, a mind trained to be critical everywhere in the use of evidence."
+    },
+    {
+      "id": "text-300",
+      "text": "-Brand Blanchard"
+    },
+    {
+      "id": "text-301",
+      "text": "8"
+    },
+    {
+      "id": "text-302",
+      "text": "CHAPTER 1 Introduction to Critical Thinking"
+    },
+    {
+      "id": "text-303",
+      "text": "AND FOR TOMORROW."
+    },
+    {
+      "id": "text-304",
+      "text": "AN ESSAY ON THE TOPIC"
+    },
+    {
+      "id": "text-305",
+      "text": "I WANT YOU TO WRITE"
+    },
+    {
+      "id": "text-306",
+      "text": "OF INDEPENDENT THOUGHT."
+    },
+    {
+      "id": "text-307",
+      "text": "SCRIBBLE!"
+    },
+    {
+      "id": "text-308",
+      "text": "SCRIBBLE!"
+    },
+    {
+      "id": "text-309",
+      "text": "SCRIBBLE! SCRIBBLE!"
+    },
+    {
+      "id": "text-310",
+      "text": "_AND IN MY VIEW, JEFFERSONS"
+    },
+    {
+      "id": "text-311",
+      "text": "LACKED CONVICTION. OKAY, ANY"
+    },
+    {
+      "id": "text-312",
+      "text": "DEFENSE OF THESE BASIC RIGHTS"
+    },
+    {
+      "id": "text-313",
+      "text": "DISCUSSION OF WHAT I'VE"
+    },
+    {
+      "id": "text-314",
+      "text": "COVERED SO FAR?"
+    },
+    {
+      "id": "text-315",
+      "text": "SCRIBBLE!"
+    },
+    {
+      "id": "text-316",
+      "text": "SCRIBBLE!"
+    },
+    {
+      "id": "text-317",
+      "text": "SCRIBBLE!"
+    },
+    {
+      "id": "text-318",
+      "text": "SCRIBBLE!"
+    },
+    {
+      "id": "text-319",
+      "text": "LET ME JUST ADD THAT PERSONALLY"
+    },
+    {
+      "id": "text-320",
+      "text": "BE A SILLY, INCONSEQUENTIAL"
+    },
+    {
+      "id": "text-321",
+      "text": "I BELIEVE THE BILL OF RIGHTS TO"
+    },
+    {
+      "id": "text-322",
+      "text": "RECAPITULATION OF TRUTHS"
+    },
+    {
+      "id": "text-323",
+      "text": "STITUTION. ANY COMMENT?"
+    },
+    {
+      "id": "text-324",
+      "text": "ALREADY FOUND IN THE CON-"
+    },
+    {
+      "id": "text-325",
+      "text": "SCRIBBLE!"
+    },
+    {
+      "id": "text-326",
+      "text": "SCRIBBLE!"
+    },
+    {
+      "id": "text-327",
+      "text": "SCRIBBLE!"
+    },
+    {
+      "id": "text-328",
+      "text": "JEFFERSON WAS THE"
+    },
+    {
+      "id": "text-329",
+      "text": "IS FASCISM! BLACK IS"
+    },
+    {
+      "id": "text-330",
+      "text": "ANTICHRIST! DEMOCRACY"
+    },
+    {
+      "id": "text-331",
+      "text": "WHITE! NIGHT IS DAY!"
+    },
+    {
+      "id": "text-332",
+      "text": "SCRIBBLE!"
+    },
+    {
+      "id": "text-333",
+      "text": "SCRIBBLE!"
+    },
+    {
+      "id": "text-334",
+      "text": "SCRIBBLE!"
+    },
+    {
+      "id": "text-335",
+      "text": "EVERYONE"
+    },
+    {
+      "id": "text-336",
+      "text": "GOT THAT?"
+    },
+    {
+      "id": "text-337",
+      "text": "BAA!"
+    },
+    {
+      "id": "text-338",
+      "text": "BAA! BAA! SAR, SIR! BAA!"
+    },
+    {
+      "id": "text-339",
+      "text": "37"
+    },
+    {
+      "id": "text-340",
+      "text": "OF COURSE NOT."
+    },
+    {
+      "id": "text-341",
+      "text": "YOU'RE TOO BUSY"
+    },
+    {
+      "id": "text-342",
+      "text": "GETTING IT"
+    },
+    {
+      "id": "text-343",
+      "text": "ALL DOWN."
+    },
+    {
+      "id": "text-344",
+      "text": "NO, SCRATCH THAT! THE CONSTITUTION"
+    },
+    {
+      "id": "text-345",
+      "text": "ITSELF SHOULD NEVER HAVE BEEN"
+    },
+    {
+      "id": "text-346",
+      "text": "RATIFIED! IT'S A DANGEROUS"
+    },
+    {
+      "id": "text-347",
+      "text": "DOCUMENT! ALL POWER SHOULD"
+    },
+    {
+      "id": "text-348",
+      "text": "REST WITH THE EXECUTIVE!"
+    },
+    {
+      "id": "text-349",
+      "text": "WHAT DO YOU THINK"
+    },
+    {
+      "id": "text-350",
+      "text": "OF THAT?"
+    },
+    {
+      "id": "text-351",
+      "text": "SCRATCH!"
+    },
+    {
+      "id": "text-352",
+      "text": "SCRATCH!"
+    },
+    {
+      "id": "text-353",
+      "text": "SCRATCH!"
+    },
+    {
+      "id": "text-354",
+      "text": "SCRATCH!"
+    },
+    {
+      "id": "text-355",
+      "text": "1-27"
+    },
+    {
+      "id": "text-356",
+      "text": "TEACHING"
+    },
+    {
+      "id": "text-357",
+      "text": "IS DEAD."
+    },
+    {
+      "id": "text-358",
+      "text": "BOY, THIS"
+    },
+    {
+      "id": "text-359",
+      "text": "COURSE IS"
+    },
+    {
+      "id": "text-360",
+      "text": "REALLY"
+    },
+    {
+      "id": "text-361",
+      "text": "GETTING"
+    },
+    {
+      "id": "text-362",
+      "text": "INTEREST-"
+    },
+    {
+      "id": "text-363",
+      "text": "ING."
+    },
+    {
+      "id": "text-364",
+      "text": "YOU SAID"
+    },
+    {
+      "id": "text-365",
+      "text": "IT. I DIDN'T"
+    },
+    {
+      "id": "text-366",
+      "text": "KNOW HALF"
+    },
+    {
+      "id": "text-367",
+      "text": "THIS STUFF."
+    },
+    {
+      "id": "text-368",
+      "text": "SCRIBBLE! SCRIBBLE!"
+    },
+    {
+      "id": "text-369",
+      "text": "Doonesbury © G. B. Trudeau. Reprinted with permission of Universal Press Syndicate. All rights reserved."
+    },
+    {
+      "id": "text-370",
+      "text": "To succeed in college, you must, of course, be able to understand the material you are studying. A course in critical thinking cannot make inherently diffi  cult  material  easy  to  grasp,  but  critical  thinking  does  teach  a  variety  of skills that, with practice, can signifi  cantly improve your ability to understand the arguments and issues discussed in your college textbooks and classes."
+    },
+    {
+      "id": "text-371",
+      "text": "The Benefi  ts of Critical Thinking"
+    },
+    {
+      "id": "text-372",
+      "text": "9"
+    },
+    {
+      "id": "text-373",
+      "text": "In addition, critical thinking can help you critically evaluate what you are learning in class. During your college career, your instructors will often ask you to discuss 'critically' some argument or idea introduced in class. Critical thinking teaches a wide range of strategies and skills that can greatly improve your ability to engage in such critical evaluations."
+    },
+    {
+      "id": "text-374",
+      "text": "You will also be asked to develop your own arguments on particular topics or issues. In an American Government class, for example, you might be asked to write a paper addressing the issue of whether Congress has gone too far in restricting presidential war powers. T o write such a paper successfully, you must do more than simply fi  nd and assess relevant arguments and information. You must also be able to marshal arguments and evidence in a way that convincingly supports your view. The systematic training provided in a course in critical thinking can greatly improve that skill as well."
+    },
+    {
+      "id": "text-375",
+      "text": "Critical Thinking in the Workplace"
+    },
+    {
+      "id": "text-376",
+      "text": "Surveys indicate that fewer than half of today's college graduates can expect to be working in their major fi  eld of study within fi  ve years of graduation. This statistic speaks volumes about changing workplace realities. Increasingly, employers are looking not for employees with highly specialized career skills, since such skills can usually best be learned on the job, but for employees with good thinking and communication skills-quick learners who can solve problems, think creatively, gather and analyze information, draw appropriate conclusions from data, and communicate their ideas clearly and effectively. These are exactly the kinds of generalized thinking and problem-solving skills that a course in critical thinking aims to improve."
+    },
+    {
+      "id": "text-377",
+      "text": "Critical Thinking in Life"
+    },
+    {
+      "id": "text-378",
+      "text": "Critical thinking is valuable in many contexts outside the classroom and the workplace. Let's look briefl  y at three ways in which this is the case."
+    },
+    {
+      "id": "text-379",
+      "text": "First,  critical thinking can help us avoid making foolish personal decisions. All of us have at one time or another made decisions about consumer purchases, relationships,  personal behavior,  and the like that we later realized were seriously misguided or irrational. Critical thinking can help us avoid such mistakes by teaching us to think about important life decisions more carefully ,  clearly ,  and logically ."
+    },
+    {
+      "id": "text-380",
+      "text": "Second, critical thinking plays a vital role in promoting democratic processes. Despite what cynics might say, in a democracy it really is  'we the people' who have the ultimate say over who governs and for what purposes. It is vital, therefore, that citizens' decisions be as informed and as deliberate as possible. Many of today's most serious societal problems-environmental destruction, nuclear proliferation,  religious  and  ethnic  intolerance,  decaying  inner  cities, failing schools, spiraling health-care costs, to mention just a few-have largely been caused by poor critical thinking. And as Albert Einstein once remarked, 'The signifi  cant problems we face cannot be solved at the level of thinking we were at when we created them.'"
+    },
+    {
+      "id": "text-381",
+      "text": "We don't want you to axiomatically accept the conventional wisdom on a particular subject. Indeed, your fi  rst instinct should be to question it."
+    },
+    {
+      "id": "text-382",
+      "text": "-John J. Mearsheimer"
+    },
+    {
+      "id": "text-383",
+      "text": "There is nothing more   practical than sound thinking. -Foundation for Critical Thinking"
+    },
+    {
+      "id": "text-384",
+      "text": "10"
+    },
+    {
+      "id": "text-385",
+      "text": "CHAPTER 1 Introduction to Critical Thinking"
+    },
+    {
+      "id": "text-386",
+      "text": "Citizens who think for themselves, rather than uncritically ingesting what their leaders tell them, are the absolutely necessary ingredient of a society that is to remain truly free."
+    },
+    {
+      "id": "text-387",
+      "text": "-Howard Kahane"
+    },
+    {
+      "id": "text-388",
+      "text": "Third, critical thinking is worth studying for its own sake, simply for the personal enrichment it can bring to our lives. One of the most basic truths of the human condition is that most people, most of the time, believe what they are told.  Throughout most of recorded history, people accepted without question that the earth was the center of the universe, that demons cause disease, that slavery was just, and that women are inferior to men. Critical thinking, honestly and courageously pursued, can help free us from the unexamined assumptions and biases of our upbringing and our society. It lets us step back from the prevailing customs and ideologies of our culture and ask, 'This is what I've been taught, but is it true ? In short, critical thinking allows us to lead self-directed, 'examined' lives. Such personal liberation is, as the word itself implies, the ultimate goal of a liberal arts education. Whatever other benefi  ts it brings, a liberal education can have no greater reward."
+    },
+    {
+      "id": "text-389",
+      "text": "BARRIERS TO CRITICAL THINKING"
+    },
+    {
+      "id": "text-390",
+      "text": "The preceding  section  raises  an  obvious  question:  If  critical  thinking  is  so important, why is it that un critical thinking is so common? Why is it that so many people-including many highly educated and intelligent people-fi  nd critical thinking so diffi  cult?"
+    },
+    {
+      "id": "text-391",
+      "text": "The reasons, as you might expect, are quite complex. Here is a list of some of the most common barriers to critical thinking:"
+    },
+    {
+      "id": "text-392",
+      "text": "   lack of relevant background information"
+    },
+    {
+      "id": "text-393",
+      "text": "   poor reading skills"
+    },
+    {
+      "id": "text-394",
+      "text": "   bias"
+    },
+    {
+      "id": "text-395",
+      "text": "   prejudice"
+    },
+    {
+      "id": "text-396",
+      "text": "   superstition"
+    },
+    {
+      "id": "text-397",
+      "text": "   egocentrism (self-centered thinking)"
+    },
+    {
+      "id": "text-398",
+      "text": "   sociocentrism (group-centered thinking)"
+    },
+    {
+      "id": "text-399",
+      "text": "   peer pressure"
+    },
+    {
+      "id": "text-400",
+      "text": "   conformism"
+    },
+    {
+      "id": "text-401",
+      "text": "   provincialism"
+    },
+    {
+      "id": "text-402",
+      "text": "   narrow-mindedness"
+    },
+    {
+      "id": "text-403",
+      "text": "   closed-mindedness"
+    },
+    {
+      "id": "text-404",
+      "text": "   distrust in reason"
+    },
+    {
+      "id": "text-405",
+      "text": "   relativistic thinking"
+    },
+    {
+      "id": "text-406",
+      "text": "   stereotyping"
+    },
+    {
+      "id": "text-407",
+      "text": "   unwarranted assumptions"
+    },
+    {
+      "id": "text-408",
+      "text": "   scapegoating"
+    },
+    {
+      "id": "text-409",
+      "text": "   rationalization"
+    },
+    {
+      "id": "text-410",
+      "text": "Barriers to Critical Thinking"
+    },
+    {
+      "id": "text-411",
+      "text": "11"
+    },
+    {
+      "id": "text-412",
+      "text": "   denial"
+    },
+    {
+      "id": "text-413",
+      "text": "   wishful thinking"
+    },
+    {
+      "id": "text-414",
+      "text": "   short-term thinking"
+    },
+    {
+      "id": "text-415",
+      "text": "   selective perception"
+    },
+    {
+      "id": "text-416",
+      "text": "   selective memory"
+    },
+    {
+      "id": "text-417",
+      "text": "   overpowering emotions"
+    },
+    {
+      "id": "text-418",
+      "text": "   self-deception"
+    },
+    {
+      "id": "text-419",
+      "text": "   face-saving"
+    },
+    {
+      "id": "text-420",
+      "text": "   fear of change"
+    },
+    {
+      "id": "text-421",
+      "text": "Let's  examine  in  detail  fi  ve  of  these  impediments-egocentrism,  sociocentrism, unwarranted assumptions, relativistic thinking, and wishful thinkingthat play an especially powerful role in hindering critical thinking."
+    },
+    {
+      "id": "text-422",
+      "text": "Egocentrism"
+    },
+    {
+      "id": "text-423",
+      "text": "Egocentrism is the tendency to see reality as centered on oneself. Egocentrics are selfi  sh,  self-absorbed people who view their interests, ideas, and values as superior to everyone else's. All of us are affected to some degree by egocentric biases."
+    },
+    {
+      "id": "text-424",
+      "text": "Egocentrism can manifest itself in a variety of ways.  T wo common forms are self-interested thinking and self-serving bias."
+    },
+    {
+      "id": "text-425",
+      "text": "Self-interested thinking is the tendency to accept and defend beliefs that harmonize with one's self-interest. Almost no one is immune to self-interested thinking. Most doctors support legislation making it more diffi  cult for them to be sued for malpractice; most lawyers do not. Most state university professors strongly support tenure, paid sabbaticals, low teaching loads, and a strong faculty  voice  in  university  governance;  many  state  taxpayers  and  university administrators do not. Most factory workers support laws requiring advance notice of plant closings; most factory owners do not. Most American voters favor  campaign  fi  nance  reform;  most  elected  politicians  do  not.  Of  course, some of these beliefs may be supported by good reasons. From a psychological standpoint, however, it is likely that self-interest plays at least some role in shaping the respective attitudes and beliefs."
+    },
+    {
+      "id": "text-426",
+      "text": "Self-interested thinking, however understandable it may seem, is a major obstacle  to  critical  thinking.  Everyone  fi  nds  it  tempting  at  times  to  reason that 'this benefi  ts me, therefore it must be good'; but from a critical thinking standpoint, such  'reasoning' is a sham. Implicit in such thinking is the assumption that 'What is most important is what I want and need.' But why should I,  or anyone else, accept such an arbitrary and obviously self-serving assumption? What makes your wants and needs more important than everyone else's? Critical thinking condemns such special pleading. It demands that we weigh evidence  and  arguments  objectively  and  impartially.  Ultimately,  it  demands that we revere truth-even when it hurts."
+    },
+    {
+      "id": "text-427",
+      "text": "How quick come the reasons for approving what we like! -Jane Austen"
+    },
+    {
+      "id": "text-428",
+      "text": "Admit your faults. I would if I had any. -Milton Berle"
+    },
+    {
+      "id": "text-429",
+      "text": "12"
+    },
+    {
+      "id": "text-430",
+      "text": "CHAPTER 1 Introduction to Critical Thinking"
+    },
+    {
+      "id": "text-431",
+      "text": "Calvin and Hobbes"
+    },
+    {
+      "id": "text-432",
+      "text": "ALL THE TIME! THEY"
+    },
+    {
+      "id": "text-433",
+      "text": "COMPLAIN ABOUT"
+    },
+    {
+      "id": "text-434",
+      "text": "THE LEAST"
+    },
+    {
+      "id": "text-435",
+      "text": "LITTLE THING!"
+    },
+    {
+      "id": "text-436",
+      "text": "1·14"
+    },
+    {
+      "id": "text-437",
+      "text": "The one thing that unites all human beings, regardless of age, gender, religion, economic status, or ethnic background, is that, deep down inside, we all believe that we are aboveaverage drivers. -Dave Barry"
+    },
+    {
+      "id": "text-438",
+      "text": "THEY JUST GO ON AND ON,"
+    },
+    {
+      "id": "text-439",
+      "text": "THEY NEVER LET GO OF IT!"
+    },
+    {
+      "id": "text-440",
+      "text": "THE SUBJECT AFTER A WHILE,"
+    },
+    {
+      "id": "text-441",
+      "text": "BUT THEY NEVER DO! THEY JUST"
+    },
+    {
+      "id": "text-442",
+      "text": "by Bill Watterson"
+    },
+    {
+      "id": "text-443",
+      "text": "MAYBE THEYRE"
+    },
+    {
+      "id": "text-444",
+      "text": "NOT VERY"
+    },
+    {
+      "id": "text-445",
+      "text": "SELF - AWARE."
+    },
+    {
+      "id": "text-446",
+      "text": "BOY, THAT'S"
+    },
+    {
+      "id": "text-447",
+      "text": "ANOTHER THING"
+    },
+    {
+      "id": "text-448",
+      "text": "THAT GETS ON"
+    },
+    {
+      "id": "text-449",
+      "text": "LONG AFTER ANYONE ELSE"
+    },
+    {
+      "id": "text-450",
+      "text": "IS INTERESTED: IT'S JUST COMPLAIN, COMPLAIN, COMPLAIN!"
+    },
+    {
+      "id": "text-451",
+      "text": "PEOPLE WHO GRIPE ALL THE"
+    },
+    {
+      "id": "text-452",
+      "text": "TIME REALLY DRIVE ME NUTS!"
+    },
+    {
+      "id": "text-453",
+      "text": "KEEP GRIPING UNTIL YOU START"
+    },
+    {
+      "id": "text-454",
+      "text": "TO WONDER, \"WHAT'S WRONG WITH"
+    },
+    {
+      "id": "text-455",
+      "text": "THIS IDIOT?\" BUT THEY GO ON"
+    },
+    {
+      "id": "text-456",
+      "text": "COMPLAINING AND REPEATING"
+    },
+    {
+      "id": "text-457",
+      "text": "WHAT THEY'VE ALREADY SAID!"
+    },
+    {
+      "id": "text-458",
+      "text": "MY NERVES!"
+    },
+    {
+      "id": "text-459",
+      "text": "CALVIN AND HOBBES © Watterson. Reprinted with permission of Universal Press Syndicate. All rights reserved."
+    },
+    {
+      "id": "text-460",
+      "text": "Self-serving bias is the tendency to overrate oneself-to see oneself as better in some respect than one actually is. We have all known braggarts or know-it-alls who claim to be more talented or knowledgeable than they really are. If you are like most people, you probably think of yourself as being an unusually self-aware person who is largely immune from any such self-deception. If so, then you too are probably suffering from self-serving bias."
+    },
+    {
+      "id": "text-461",
+      "text": "Studies show that self-serving bias is an extremely common trait. In one survey one million high school seniors were asked to rate themselves on their  'ability to get along with others. ' Not a single respondent rated himself below average in such ability . 9 Other surveys have shown that 90 percent of business managers and more than 90 percent of college professors rate their performance as better than average. It is easy ,  of course,  to understand why people tend to overrate themselves.   W e all like to feel good about ourselves. Nobody likes to think of himself or herself as being 'below average' in some important respect. At the same time, however, it is important to be able to look honestly at our personal strengths and weaknesses. We want to set high personal goals, but not goals that are wildly unrealistic. Selfconfi  dence grounded in genuine accomplishment is an important element of success.  Overconfi  dence is an obstacle to genuine personal and intellectual growth."
+    },
+    {
+      "id": "text-462",
+      "text": "EXERCISE 1.2"
+    },
+    {
+      "id": "text-463",
+      "text": "Are you overconfi  dent in your beliefs? Here's a simple test to determine if you are. For each of the following ten items, provide a low and a high guess such that you are 90 percent sure the correct answer falls between the two.  Y our challenge is to be neither too narrow (i.e., overconfi  dent) nor too wide (i.e., underconfi  dent). If you successfully meet the challenge, you should have 10 percent misses-that is, exactly one miss. 10"
+    },
+    {
+      "id": "text-464",
+      "text": "Barriers to Critical Thinking"
+    },
+    {
+      "id": "text-465",
+      "text": "13"
+    },
+    {
+      "id": "text-466",
+      "text": "Sociocentrism"
+    },
+    {
+      "id": "text-467",
+      "text": "Sociocentrism is group-centered thinking. Just as egocentrism can hinder rational thinking by focusing excessively on the self, so sociocentrism can hinder rational thinking by focusing excessively on the group."
+    },
+    {
+      "id": "text-468",
+      "text": "Sociocentrism  can  distort  critical  thinking  in  many  ways. T wo  of  the most important are group bias and conformism."
+    },
+    {
+      "id": "text-469",
+      "text": "Group bias is the tendency to see one's own group (nation, tribe, sect, peer group, and the like) as being inherently better than others. Social scientists tell us that such thinking is extremely common throughout human history and across cultures. Just as we seem naturally inclined to hold infl  ated views of ourselves, so we fi  nd it easy to hold infl  ated views of our family , our community, or our nation. Conversely, we fi  nd it easy to look with suspicion or disfavor on those we regard as 'outsiders.'"
+    },
+    {
+      "id": "text-470",
+      "text": "Most people absorb group bias unconsciously, usually from early childhood. It is common, for example, for people to grow up thinking that their society's beliefs, institutions, and values are better than those of other societies. Consider this exchange between eight-year-old Maurice D. and the wellknown Swiss scientist and philosopher Jean Piaget:"
+    },
+    {
+      "id": "text-471",
+      "text": "Maurice D. (8 years, 3 months old): If you didn't have any nationality and you were given a free choice of nationality , which would you choose ? Swiss nationality . Why? Because I was born in Switzerland. Now look, do you think the French and"
+    },
+    {
+      "id": "text-472",
+      "text": "He who knows most, knows best how little he knows."
+    },
+    {
+      "id": "text-473",
+      "text": "-Thomas Jefferson"
+    },
+    {
+      "id": "text-474",
+      "text": "Custom and example have a much more persuasive power than any certitude obtained by way of inquiry."
+    },
+    {
+      "id": "text-475",
+      "text": "-René Descartes"
+    },
+    {
+      "id": "text-476",
+      "text": "14"
+    },
+    {
+      "id": "text-477",
+      "text": "CHAPTER 1"
+    },
+    {
+      "id": "text-478",
+      "text": "Introduction to Critical Thinking"
+    },
+    {
+      "id": "text-479",
+      "text": "To those who would investigate the cause of existing opinions, the study of predispositions is much more important than the study of argument."
+    },
+    {
+      "id": "text-480",
+      "text": "-W. E. H. Lecky"
+    },
+    {
+      "id": "text-481",
+      "text": "Pop Culture Connection"
+    },
+    {
+      "id": "text-482",
+      "text": "Poker and Critical Thinking"
+    },
+    {
+      "id": "text-483",
+      "text": "Poker players fall victim to critical thinking barriers like wishful thinking and self-serving bias just like anybody else. 12 One barrier that can be particularly costly to poker players is overconfi  dence. Overconfi  dent players think that they ' re better, or luckier, than they actually are. This often leads them to play with far superior opponents, to stay in too many hands, and to bet recklessly. The result: Players who overrate their abilities quickly become ATMs for their tablemates."
+    },
+    {
+      "id": "text-484",
+      "text": "Poker legend Doyle Brunson tells a cautionary tale about the dangers of overconfi  dence. A cocky New Yorker calling himself 'Rochester Ricky' and fl  ashing a big bankroll walked into a Fort Worth poker parlor. Around the table sat Amarillo Slim, Puggy Pearson, Johnny Moss, Sailor Roberts, Brunson himself, and a couple of Texas businessmen. Two things quickly became apparent. Though he knew his game, Rochester hadn ' t played much no-limit poker, and he hadn't a clue he was playing against some of the best no-limit Hold'em poker talent in the world."
+    },
+    {
+      "id": "text-485",
+      "text": "Rochester  didn't  realize  that  strategies  that  work  well  in  limit games (for example, calling frequently and bluffi  ng cautiously) often backfi  re in no-limit games. His parting words as he gathered up the paltry remnants of his $10,000 bankroll were 'If you guys are ever in Rochester,  don't  bother  to  look  me  up.  You  won't  see  me  playing Hold'em against Texans as long as I live.' 13"
+    },
+    {
+      "id": "text-486",
+      "text": "As the great American philosopher Clint Eastwood said, 'A man's got to know his limitations.'"
+    },
+    {
+      "id": "text-487",
+      "text": "the Swiss are equally nice, or the one nicer or less nice than the other? The Swiss are nicer . Why? The French are always nasty . Who is more intelligent, the Swiss or the French, or do you think they're just the same? The Swiss are more intelligent. Why? Because they learn French quickly . If I asked a French boy to choose any nationality he liked, what country do you think he'd choose? He'd choose France. Why? Because he was born in France. And what would he say about who's nicer? Would he think the Swiss and the French equally nice or one better than the other? He'd say the French are nicer. Why? Because he was born in France. And who would he think more intelligent? The French. Why? He'd say that the French want to learn quicker than the Swiss. Now you and the French boy don't really give the same answer. Who do you think answered best? I did. Why? Because Switzerland is always better. 14"
+    },
+    {
+      "id": "text-488",
+      "text": "Although  most  people  outgrow  such  childish  nationalistic  biases  to  some extent, few of us manage to outgrow them completely. Clearly, this kind of 'mine-is-better' thinking lies at the root of a great deal of human confl  ict, intolerance, and oppression."
+    },
+    {
+      "id": "text-489",
+      "text": "Conformism refers  to  our  tendency  to  follow  the  crowd-that  is,  to conform (often unthinkingly) to authority or to group standards of conduct"
+    },
+    {
+      "id": "text-490",
+      "text": "Barriers to Critical Thinking"
+    },
+    {
+      "id": "text-491",
+      "text": "15"
+    },
+    {
+      "id": "text-492",
+      "text": "and belief.  The desire to belong, to be part of the in-group, can be among the most powerful of human motivations. As two classic experiments demonstrate, this desire to conform can seriously cripple our powers of critical reasoning and decision making."
+    },
+    {
+      "id": "text-493",
+      "text": "In the fi  rst experiment, conducted in the 1950s by Solomon Asch, groups of eight college students were asked to match a standard line like the following"
+    },
+    {
+      "id": "text-494",
+      "text": "with three comparison lines such as these:"
+    },
+    {
+      "id": "text-495",
+      "text": "A"
+    },
+    {
+      "id": "text-496",
+      "text": "B"
+    },
+    {
+      "id": "text-497",
+      "text": "C"
+    },
+    {
+      "id": "text-498",
+      "text": "In each group, only one of the eight participants was unaware of the true nature of the experiment; the other seven were confederates working in league with the experimenter. In each case the single true subject was seated at the end of the table and asked to answer last. In some trials the seven confederates unanimously gave the correct answer (B); in others they unanimously gave an incorrect answer. The results: When no pressure to conform was present, subjects  gave  the  correct  answer  more  than  99  percent  of  the  time. When faced with the united opposition of their peers, however, almost one-third (32 percent) of the subjects refused to believe their own eyes and gave answers that were obviously incorrect!"
+    },
+    {
+      "id": "text-499",
+      "text": "Another famous experiment was conducted by Stanley Milgram in the 1960s. 15 In Milgram's experiment, subjects were asked to administer a series of increasingly severe electrical shocks to people whom the subjects could hear but couldn't see. (In fact, no actual shocks were given; the shock  'victims' were actually confederates who merely pretended to be in pain.) Subjects were told that they were participating in a study of the effects of punishment on learning.  Their task was to act as  'teachers' who infl  icted progressively more painful shocks on 'learners' whenever the latter failed to answer a question correctly. The severity of the shocks was controlled by a series of thirty switches, which ranged in 15-volt intervals from 15 volts ('Slight Shock') to 450 volts ('XX Danger: Severe Shock'). The purpose of the study was to determine how far ordinary people would go in infl  icting pain on total strangers, simply because they were asked to do so by someone perceived to be 'an authority.'"
+    },
+    {
+      "id": "text-500",
+      "text": "The results were, well, shocking. More than 85 percent of the subjects continued to administer shocks beyond the 300-volt mark, long after the point at which they could hear the victims crying out or pounding on the walls in pain. After the 330-volt mark, the screaming stopped, and for all the subjects knew, the victims were either unconscious or dead. Despite that, nearly twothirds (65 percent) of the subjects continued to administer shocks, as they were instructed, until they had administered the maximum 450 volts."
+    },
+    {
+      "id": "text-501",
+      "text": "The lesson  of  these  studies  is  clear: 'Authority  moves  us. W e  are  impressed, infl  uenced, and intimidated by authority, so much so that, under the right  conditions,  we  abandon  our  own  values,  beliefs,  and  judgments,  even doubt our own immediate sensory experience.' 16 As critical thinkers, we need"
+    },
+    {
+      "id": "text-502",
+      "text": "When fi  fty million people say a foolish thing it is still a foolish thing."
+    },
+    {
+      "id": "text-503",
+      "text": "-Anatole France"
+    },
+    {
+      "id": "text-504",
+      "text": "When all think alike, then no one is thinking. -Walter Lippmann"
+    },
+    {
+      "id": "text-505",
+      "text": "Man is born to think for himself. -Denis Diderot"
+    },
+    {
+      "id": "text-506",
+      "text": "16"
+    },
+    {
+      "id": "text-507",
+      "text": "CHAPTER 1 Introduction to Critical Thinking"
+    },
+    {
+      "id": "text-508",
+      "text": "to be aware of the seductive power of peer pressure and reliance on authority and develop habits of independent thinking to combat them."
+    },
+    {
+      "id": "text-509",
+      "text": "Unwarranted Assumptions and Stereotypes"
+    },
+    {
+      "id": "text-510",
+      "text": "An assumption is something we take for granted, something we believe to be true without any proof or conclusive evidence. Almost everything we think and do is based on assumptions. If the weather report calls for rain, we take an umbrella because we assume that the meteorologist is not lying, that the report is based on a scientifi  c analysis of weather patterns, that the instruments are accurate, and so forth. There may be no proof that any of this is true, but we realize that it is wiser to take the umbrella than to insist that the weather bureau provide exhaustive evidence to justify its prediction."
+    },
+    {
+      "id": "text-511",
+      "text": "Although we often hear the injunction 'Don't assume,' it would be impossible to get through a day without making assumptions; in fact, many of our daily actions are based on assumptions we have drawn from the patterns in our experience.  Y ou go to class at the scheduled time because you assume that class is being held at its normal hour and in its same place.  Y ou don't call the professor each day to ask if class is being held; you just assume that it is. Such assumptions are warranted, which  means  that  we  have  good  reason  to  hold them. When you see a driver coming toward you with the turn signal on, you have good reason to believe that the driver intends to turn.  Y ou may be incorrect, and it might be safer to withhold action until you are certain, but your assumption is not unreasonable."
+    },
+    {
+      "id": "text-512",
+      "text": "Unwarranted assumptions, however, are unreasonable. An unwarranted assumption is something taken for granted without good reason. Such assumptions often prevent our seeing things clearly. For example, our attraction for someone might cause us to assume that he or she feels the same way and thus to interpret that person's actions incorrectly."
+    },
+    {
+      "id": "text-513",
+      "text": "One of the most common types of unwarranted assumptions is a stereotype . The word stereotype comes from the printing press era, when plates, or stereotypes, were used to produce identical copies of one page. Similarly, when we stereotype, as the word is now used, we assume that individual people have all been stamped from one plate, so all politicians are alike, or Muslims, or African Americans, professors, women, and so forth.  When we form an opinion of someone that is based not on his or her individual qualities but, rather, on his or her membership in a particular group, we are assuming that all or virtually all members of that group are alike. Because people are not identical, no matter what race or other similarities they share, stereotypical conceptions will often be false or misleading."
+    },
+    {
+      "id": "text-514",
+      "text": "Typically, stereotypes are arrived at through a process known as hasty generalization, in which one draws a conclusion about a large class of things (in this case, people) from a small sample. If we meet one South Bergian who is rude, we might jump to the conclusion that all South Bergians are rude. Or we might generalize from what we have heard from a few friends or read"
+    },
+    {
+      "id": "text-515",
+      "text": "Barriers to Critical Thinking"
+    },
+    {
+      "id": "text-516",
+      "text": "17"
+    },
+    {
+      "id": "text-517",
+      "text": "in a single news story. Often the media-advertisements, the news, movies, and so forth-encourage stereotyping by the way they portray groups of people."
+    },
+    {
+      "id": "text-518",
+      "text": "The assumptions we need to become most conscious of are not the ones that lead to our routine behaviors, such as carrying an umbrella or going to class, but the ones on which we base our more important attitudes, actions, and decisions. If we are conscious of our tendency to stereotype, we can take measures to end it."
+    },
+    {
+      "id": "text-519",
+      "text": "EXERCISE 1.3"
+    },
+    {
+      "id": "text-520",
+      "text": "I.   Read this story and answer the questions that follow."
+    },
+    {
+      "id": "text-521",
+      "text": "When it happened, a disturbing mix of feelings bubbled inside you. It sickened you to watch the boat slip beneath the waves and disappear forever; so much work had gone into maintaining it and keeping it afl  oat, but at least everyone was safe in the tiny lifeboat you'd had just enough time to launch. You secretly congratulated yourself for having had the foresight to stock the lifeboat with a few emergency items, such as a small amount of food and water, but you knew that a boat built to hold three, maybe four people wasn't going to survive too long with such an overload of passengers."
+    },
+    {
+      "id": "text-522",
+      "text": "You looked around at your companions: the brilliant Dr. Brown, whose cleverness and quick wit had impressed you on many occasions; Marie Brown, pregnant and clearly exhausted from the climb into the lifeboat; Lieutenant Ashley Morganstern, a twenty-year veteran who'd seen the most brutal sorts of combat; the lieutenant's secretary and traveling companion, whose shirt you noticed for the fi  rst time bore the monogram LB, but whom everyone called, simply, 'Letty'; and Eagle-Eye Sam, the trusted friend who'd been at your side for many years as you sailed the oceans in your precious, now-vanished boat and whose nickname came from his ability to spot the smallest objects seemingly miles away at sea."
+    },
+    {
+      "id": "text-523",
+      "text": "Seeing the fear on your passengers' faces, you tried to comfort them: 'Don't worry; we'll be fi  ne. They'll be looking for us right away. I'm sure of it.' But you weren't so sure. In fact, you knew it wasn't true. It might be days before you were found, since you'd had no time to radio for help. Rescuers probably wouldn't be dispatched until Friday, fi  ve days from now, when your failure to show up in port would fi  nally arouse concern."
+    },
+    {
+      "id": "text-524",
+      "text": "On the third day, your passengers showed increasing signs of frustration, anger, and fear. 'Where are they?' Marie cried. 'We can't go on like this!' You knew she was right. We can't, you thought, not all of us anyway."
+    },
+    {
+      "id": "text-525",
+      "text": "On the fourth day, the food was completely gone, and just enough water remained to keep perhaps three people alive for another day, maybe two. Suddenly, things got worse. 'Is that water?!' Marie screamed, pointing a shaking fi  nger at the bottom of the lifeboat. Horrifi  ed, you looked down to see a slight trickle of water seeping in at the very center of the boat. Dr. Brown grabbed a T-shirt that was lying in the bottom of the boat and used it like a sponge to absorb the water, wringing it out over the side and plunging it into the invading water again and again. But it was no use; the water began to seep in faster than Brown could work."
+    },
+    {
+      "id": "text-526",
+      "text": "General notions are generally wrong. -  Mary Worthley Montague"
+    },
+    {
+      "id": "text-527",
+      "text": "18"
+    },
+    {
+      "id": "text-528",
+      "text": "CHAPTER 1 Introduction to Critical Thinking"
+    },
+    {
+      "id": "text-529",
+      "text": "'We're too heavy,' the lieutenant insisted without emotion. 'We've got to lighten the load. Someone has to get out and swim.'"
+    },
+    {
+      "id": "text-530",
+      "text": "'Swim?!' Marie gasped in disbelief. 'Are you insane?! There are sharks in these waters!'"
+    },
+    {
+      "id": "text-531",
+      "text": "'Who's it going to be, Captain?' the lieutenant asked almost coldly, staring you square in the eye. 'Which one of us swims?'"
+    },
+    {
+      "id": "text-532",
+      "text": "'Me. I'll go,' you say, swinging your leg out over the side of the boat."
+    },
+    {
+      "id": "text-533",
+      "text": "'No,' Letty insisted. 'You're the only one who knows how to navigate. If you go, we'll all die. You must choose one of us to sacrifi  ce.'"
+    },
+    {
+      "id": "text-534",
+      "text": "And so you did."
+    },
+    {
+      "id": "text-535",
+      "text": "A.    Answer the following questions individually."
+    },
+    {
+      "id": "text-536",
+      "text": "   Which one did you choose? Why? Why didn't you choose the others?"
+    },
+    {
+      "id": "text-537",
+      "text": "   As you read, you probably imagined what the characters looked like. From the image you had of them, describe the following characters in a few sentences:"
+    },
+    {
+      "id": "text-538",
+      "text": "The Captain Dr. Brown Marie Brown Lieutenant Ashley Morganstern Letty Eagle-Eye Sam"
+    },
+    {
+      "id": "text-539",
+      "text": "   Do you think Dr. Brown is related to Marie Brown? If so, how?"
+    },
+    {
+      "id": "text-540",
+      "text": "B.  Now form groups of three and complete the following tasks:"
+    },
+    {
+      "id": "text-541",
+      "text": "   Compare your responses to question 1 in part A. Discuss the reasons for your decisions. Is there any consensus in the group?"
+    },
+    {
+      "id": "text-542",
+      "text": "   Do you all agree on the relationship between Dr. Brown and Marie Brown?"
+    },
+    {
+      "id": "text-543",
+      "text": "   What evidence is there in the story to support your answer for question 3 in part A? Is it possible that they are related in another way or not at all?"
+    },
+    {
+      "id": "text-544",
+      "text": "   Look at your portraits of Dr. Brown. How many assumptions did you and your group members make about the doctor's gender, age, appearance, and profession? What evidence in the story supports your image of the doctor? If your images are similar, what do you think accounts for that similarity? Are your mental images similar to ones we normally see in the media, for example?"
+    },
+    {
+      "id": "text-545",
+      "text": "   Look at your portraits of the other characters. First, what similarities do you fi  nd among your group's members? Second, what evidence is there in the story to support your assumptions? Are other assumptions possible? Finally, where do you think your mental images came from?"
+    },
+    {
+      "id": "text-546",
+      "text": "II.  In groups of three or four, name and explain a stereotypical conception people may have had about you over the years. Note how that stereotypical conception keeps others from coming to know you more accurately. Turn your page over and exchange papers with other members of your group. See if the other members can determine which stereotype description goes with what member of your group."
+    },
+    {
+      "id": "text-547",
+      "text": "Barriers to Critical Thinking"
+    },
+    {
+      "id": "text-548",
+      "text": "19"
+    },
+    {
+      "id": "text-549",
+      "text": "Relativistic Thinking"
+    },
+    {
+      "id": "text-550",
+      "text": "Virtually  every  college  professor  has  had  at  least  one  conversation  like  the following:"
+    },
+    {
+      "id": "text-551",
+      "text": "Janie: Professor X, I don't understand why you gave me a D on this paper."
+    },
+    {
+      "id": "text-552",
+      "text": "Prof. X: Well, as I noted in my written comments, you state your opinions, but you don't offer any reasons to back them up."
+    },
+    {
+      "id": "text-553",
+      "text": "Janie: Do you mean you gave me a low grade because you disagree with my opinions?"
+    },
+    {
+      "id": "text-554",
+      "text": "Prof. X: No, not at all, Janie.  Y ou received a low grade because you didn't give any reasons to support your opinions."
+    },
+    {
+      "id": "text-555",
+      "text": "Janie: But isn't everyone entitled to his or her own opinion? And can anyone ever really prove that his or her opinion is right and everyone else' s is wrong?  Why ,  then,  do I have to give reasons for my opinions when I'm entitled to hold them and no one can prove that they're wrong?"
+    },
+    {
+      "id": "text-556",
+      "text": "Janie, here, has fallen into the trap of relativistic thinking. It is crucial to understand why this is a trap, because once one has fallen into it, it is very diffi  cult to see any point in studying critical thinking at all."
+    },
+    {
+      "id": "text-557",
+      "text": "Relativism is the view that truth is a matter of opinion. There are two popular forms of relativism: subjectivism and cultural relativism. Subjectivism is the view that truth is a matter of individual opinion. This is the view Janie apparently holds. According to subjectivism, whatever an individual believes is  true, is true  for  that  person,  and  there  is  no  such  thing  as 'objective'  or 'absolute' truth, i.e.,  truth  that  exists  independent  of  what  anyone  believes. For example, suppose Bobby believes that abortion is wrong and Alice believes that abortion is not always wrong. According to subjectivism, abortion is always wrong for Bobby and not always wrong for Alice. Both beliefs are truefor them. And truth for one individual or another is the only kind of truth there is."
+    },
+    {
+      "id": "text-558",
+      "text": "The other common form of relativism is cultural relativism. This is the view that truth is a matter of social or cultural opinion. In other words, cultural relativism is the view that what is true for person A is what person A's culture or society believes is true. Drinking wine, for example, is widely considered to be wrong in Iran but is not generally considered to be wrong in France. According to cultural relativism, therefore, drinking wine is immoral in Iran but is morally permissible in France. Thus, for the cultural relativist, just as for the subjectivist, there is no objective or absolute standard of truth. What is true is whatever most people in a society or culture believe to be true."
+    },
+    {
+      "id": "text-559",
+      "text": "Relatively few people endorse subjectivism or cultural relativism in the pure, unqualifi  ed forms in which we have stated them.  Almost everybody would admit, for example, that 1 + 1 = 2 is true, no matter who might be ignorant or deluded enough to deny it. What relativists usually claim, therefore, is not that all truth is relative, but that truth is relative in some important domain(s). By far the most common form of relativism is moral relativism .  Like relativism generally, moral relativism comes in two major forms: moral   subjectivism and"
+    },
+    {
+      "id": "text-560",
+      "text": "20"
+    },
+    {
+      "id": "text-561",
+      "text": "CHAPTER 1 Introduction to Critical Thinking"
+    },
+    {
+      "id": "text-562",
+      "text": "cultural moral relativism. Moral subjectivism is the view that what is morally right and good for an individual, A, is whatever A believes is morally right and good. Thus, if Andy believes that premarital sex is always wrong, and Jennifer believes that it is not always wrong, according to moral subjectivism premarital sex is always wrong for Andy and is not always wrong for Jennifer."
+    },
+    {
+      "id": "text-563",
+      "text": "The other major form of moral relativism is cultural moral relativism, the view that what is morally right and good for an individual, A, is whatever A's society or culture believes is morally right and good. Thus, according to cultural moral relativism, if culture  A believes that polygamy is wrong, and culture B believes that polygamy is right, then polygamy is wrong for culture A and right for culture B."
+    },
+    {
+      "id": "text-564",
+      "text": "Cultural moral relativism is a very popular view today, especially among the young. There are two major reasons people seem to fi  nd it so attractive. One has to do with the nature of moral disagreement, and the other concerns the value of tolerance."
+    },
+    {
+      "id": "text-565",
+      "text": "Ethics, obviously, is very different from math or science. In math and science, there are arguments and disagreements, but not nearly to the extent there are  in  ethics.  In  ethics  there  is  widespread  disagreement,  the  disagreements often go very deep, and there seems to be no rational way to resolve many of them. What this shows, some people conclude, is that there is no objective truth in ethics; morality is just a matter of individual or societal opinion."
+    },
+    {
+      "id": "text-566",
+      "text": "Another reason people fi  nd cultural moral relativism attractive is that it seems to support the value of tolerance. Throughout history , terrible wars, persecutions, and acts of religious and cultural imperialism have been perpetrated by people who fi  rmly believed in the absolute righteousness of their moral beliefs and practices.  Cultural moral relativism seems to imply that we must be tolerant of other cultures'  moral beliefs and values.  If culture  A believes that polygamy is wrong,  and culture B believes that it is right,  then culture A must agree that polygamy is right for culture B, no matter how offensive the practice may be to culture A."
+    },
+    {
+      "id": "text-567",
+      "text": "Despite these apparent attractions, however, there are deep problems with cultural moral relativism, as the following exercise (adapted from a set of roleplaying scenarios developed by Professor Grant H. Cornwell 17 ) will illustrate."
+    },
+    {
+      "id": "text-568",
+      "text": "EXERCISE 1.4"
+    },
+    {
+      "id": "text-569",
+      "text": "In groups of four or fi  ve, choose a group reporter to take notes and be the group spokesperson. Read and discuss one of the following case studies as assigned by your instructor."
+    },
+    {
+      "id": "text-570",
+      "text": "Case 1"
+    },
+    {
+      "id": "text-571",
+      "text": "Defi  nition: A cultural moral relativist is one who maintains the following thesis: Whatever members of a culture believe is morally right and good is morally right and good for them."
+    },
+    {
+      "id": "text-572",
+      "text": "Y ou are a member of culture C studying cultures A and B.  Y ou are a committed cultural moral relativist, i.e., you maintain wholeheartedly the relativist thesis."
+    },
+    {
+      "id": "text-573",
+      "text": "Barriers to Critical Thinking"
+    },
+    {
+      "id": "text-574",
+      "text": "21"
+    },
+    {
+      "id": "text-575",
+      "text": "Culture A is a pacifi  st culture and believes that it is always morally wrong to commit a violent act against another human being for any reason. Culture B is a militaristic and slaveholding culture. Its members believe that it is morally good and right to invade, subjugate, and enslave other cultures. While you are observing them, culture B invades culture A."
+    },
+    {
+      "id": "text-576",
+      "text": "DISCUSSION QUESTIONS"
+    },
+    {
+      "id": "text-577",
+      "text": "   What can you consistently believe with regard to the morality of culture A? The morality of culture B? Specifi  cally, as a consistent moral relativist, can you criticize or condemn the morality of culture A? Of culture B?"
+    },
+    {
+      "id": "text-578",
+      "text": "   What can you consistently do with regard to culture B's invasion and attempted subjugation of culture A?"
+    },
+    {
+      "id": "text-579",
+      "text": "Case 2"
+    },
+    {
+      "id": "text-580",
+      "text": "Defi  nition: A cultural moral relativist is one who maintains the following thesis: Whatever members of a culture believe is morally right and good is morally right and good for them."
+    },
+    {
+      "id": "text-581",
+      "text": "You are a member of culture B and a committed cultural moral relativist, i.e.,  you maintain wholeheartedly the relativist thesis."
+    },
+    {
+      "id": "text-582",
+      "text": "Culture B is a militaristic and slaveholding culture. A majority of its members believe that it is morally right and good to invade, subjugate, and enslave other cultures."
+    },
+    {
+      "id": "text-583",
+      "text": "Culture A is a pacifi  st culture. A majority of its members believe that it is always wrong to commit any act of violence against another human being for any reason."
+    },
+    {
+      "id": "text-584",
+      "text": "Culture B believes that it is morally wrong for culture A to practice pacifi  sm. Culture B invades culture A. Its aim is to subjugate and enslave members of culture A and force some of them to participate in gladiatorial bouts for the amusement of members of culture B."
+    },
+    {
+      "id": "text-585",
+      "text": "DISCUSSION QUESTIONS"
+    },
+    {
+      "id": "text-586",
+      "text": " Is there any logical inconsistency in being a cultural moral relativist and also belonging to culture B? ( Hint: Consider not only what culture B believes is right and good for its own members to do but also what it believes is right and good for other cultures to do.) If so, which beliefs, precisely, are inconsistent?"
+    },
+    {
+      "id": "text-587",
+      "text": " What can you consistently believe with regard to the morality of culture A? The morality of culture B? Specifi  cally, as a consistent moral relativist, can you criticize or condemn the morality of culture A? Of culture B?"
+    },
+    {
+      "id": "text-588",
+      "text": " What can you consistently do with regard to culture B's invasion and attempted conquest of culture A?"
+    },
+    {
+      "id": "text-589",
+      "text": "Case 3"
+    },
+    {
+      "id": "text-590",
+      "text": "Defi  nition: A cultural moral relativist is one who maintains the following thesis: Whatever members of a culture believe is morally right and good is morally right and good for them."
+    },
+    {
+      "id": "text-591",
+      "text": "22"
+    },
+    {
+      "id": "text-592",
+      "text": "CHAPTER 1 Introduction to Critical Thinking"
+    },
+    {
+      "id": "text-593",
+      "text": "Culture B consists of two subcultures: the Alphas and the Betas.  The Alphas are a ruling majority group. They believe that it is morally right to randomly select a young child for sacrifi  ce at the beginning of each year.  The Betas are an oppressed minority group with its own distinctive cultural, moral, and religious practices. Betas believe strongly that child sacrifi  ce is morally wrong."
+    },
+    {
+      "id": "text-594",
+      "text": "Y ou are a member of culture B and a Beta.  Y ou are also a committed   cultural moral relativist, i.e.,  you maintain wholeheartedly the relativist thesis. Culture A is a pacifi  st culture. Members of this culture believe that it is always wrong to commit any act of violence against another human being for any reason."
+    },
+    {
+      "id": "text-595",
+      "text": "The Alphas believe that it is morally right to impose their beliefs and values on culture A. They believe that it is a moral atrocity that culture A does not sacrifi  ce children, and they believe that they have a moral duty to use whatever means are necessary to change the beliefs of culture A and have its members comply with this practice."
+    },
+    {
+      "id": "text-596",
+      "text": "Culture B invades culture A and begins its program of subjugation and indoctrination."
+    },
+    {
+      "id": "text-597",
+      "text": "DISCUSSION QUESTIONS"
+    },
+    {
+      "id": "text-598",
+      "text": " Is it possible for an individual to belong to more than one culture at the same time? If so, does this pose any logical diffi  culty for the cultural moral relativist?"
+    },
+    {
+      "id": "text-599",
+      "text": " Is there any logical diffi  culty in being a moral relativist and belonging to culture B? ( Hint: Consider not only what culture B believes is right and good for its own members to do but also what it believes is right and good for other cultures to do.)"
+    },
+    {
+      "id": "text-600",
+      "text": " What can you consistently believe with regard to the morality of culture A? The morality of culture B? Specifi  cally, as a consistent moral relativist, can you criticize or condemn the morality of culture A? Of culture B?"
+    },
+    {
+      "id": "text-601",
+      "text": " What can you consistently do with regard to culture B's invasion and attempted subjugation of culture A?"
+    },
+    {
+      "id": "text-602",
+      "text": " Suppose that sometime in the future the Betas become the majority subculture in culture B, and a majority of culture B comes to believe that child sacrifi  ce is wrong. Can this be described as 'moral progress' from the standpoint of cultural moral relativism?  Why or why not?"
+    },
+    {
+      "id": "text-603",
+      "text": "These cases highlight several serious problems with cultural moral relativism."
+    },
+    {
+      "id": "text-604",
+      "text": "Relativism makes it impossible for us to criticize other cultures' customs and values, even those that intuitively seem to us to be terribly wrong. We can no longer say, for example, that a particular culture is wrong to practice slavery or child sacrifi  ce, as long as that culture believes that those practices are morally right."
+    },
+    {
+      "id": "text-605",
+      "text": "Barriers to Critical Thinking"
+    },
+    {
+      "id": "text-606",
+      "text": "23"
+    },
+    {
+      "id": "text-607",
+      "text": "Relativism makes it impossible for us to criticize our own societies'  customs and values. Suppose you personally oppose racial segregation, but a majority of your society supports it. According to relativism, you must change your mind and agree that racial segregation is right in your   society . In fact,  if relativism is true,  anyone who criticizes majority   values is always wrong. T otal conformity to majority opinion is required."
+    },
+    {
+      "id": "text-608",
+      "text": "Relativism rules out the idea of moral progress. Moral values can change, but if relativism is true, they can never become better or worse, for relativism implies that what is right for a society is what that culture believes is right at that time. Thus, a relativist cannot say , for example, that the abolition of slavery or laws outlawing gender discrimination represented moral progress in the United States."
+    },
+    {
+      "id": "text-609",
+      "text": "Relativism can lead to confl  icting moral duties. There are several ways in which a relativist might fi  nd himself stuck with confl  icting moral beliefs and duties. Cases 2 and 3 highlight two ways in which this can occur: 18"
+    },
+    {
+      "id": "text-610",
+      "text": "When a relativist is a member of a society that holds beliefs that confl  ict with moral relativism (cases 2 and 3). If your society believes, for example, that child sacrifi  ce is absolutely and objectively right, then you too, as a moral relativist, must believe that child sacrifi  ce is absolutely and objectively right, for whatever moral beliefs your society holds, you must hold as well."
+    },
+    {
+      "id": "text-611",
+      "text": "When a relativist belongs to two or more cultures and those cultures hold mutually inconsistent moral beliefs (case 3). Can a person belong to two different cultures at the same time? It is hard to see why not. An Amish farmer living in Ohio, for instance, would seem to be a member of both an Amish culture and a larger American one. If such dual membership is possible, however, confl  icts can clearly occur between the two cultures' moral codes. And given relativism's claim that what is right for a person is whatever his or her culture believes is right, this could lead to confl  icting moral duties."
+    },
+    {
+      "id": "text-612",
+      "text": "Thus, cultural moral relativism has consequences that make it very diffi  cult to accept. In addition, however, it can be shown that the two main reasons people are attracted to cultural moral relativism-ethical disagreement and the value of tolerance-are not good reasons at all."
+    },
+    {
+      "id": "text-613",
+      "text": "First, does the fact that there is deep disagreement in ethics show that there  is  no  objective  moral  truth-that  ethics  is  just  a  matter  of  opinion? Hardly. Think about another area in which there is deep, pervasive, and seemingly  irresolvable  disagreement:  religion.  People  disagree  vehemently  over whether God exists, whether there is an afterlife, and so forth; yet we don't conclude from this that there is no objective truth about these matters. It may be diffi  cult to know whether God exists. But whether he exists is not simply a matter of opinion.  Thus, deep disagreement about an issue does not show that there is no objective truth about that issue."
+    },
+    {
+      "id": "text-614",
+      "text": "24"
+    },
+    {
+      "id": "text-615",
+      "text": "CHAPTER 1 Introduction to Critical Thinking"
+    },
+    {
+      "id": "text-616",
+      "text": "We all need to be a little humble in our certainties. -Tom Morris"
+    },
+    {
+      "id": "text-617",
+      "text": "The easiest thing of all is to deceive one's self; for what a man wishes, he generally believes to be true."
+    },
+    {
+      "id": "text-618",
+      "text": "-Demosthenes"
+    },
+    {
+      "id": "text-619",
+      "text": "A man hears what he wants to hear and disregards the rest."
+    },
+    {
+      "id": "text-620",
+      "text": "-Paul Simon"
+    },
+    {
+      "id": "text-621",
+      "text": "The universe is what it is, not what I choose that it should be. -Bertrand Russell"
+    },
+    {
+      "id": "text-622",
+      "text": "Second, as the cases in Exercise 1.4 make clear, cultural moral relativism does not necessarily support the value of tolerance. Relativism tells us that we should accept the customs and values of our society. Thus, if you live in an intolerant society, relativism implies that you too should be intolerant."
+    },
+    {
+      "id": "text-623",
+      "text": "Does this mean that cultural moral relativism has nothing at all to teach us? No. The fact that people disagree so much about ethics does not show that moral truth is simply a matter of opinion, but it should make us cautious and open-minded regarding our own ethical beliefs. If millions of obviously decent, intelligent people disagree with you, how can you be sure that your values are the correct ones? In this way relativism can teach us an important lesson about the value of intellectual humility. But we don't need relativismwhich is a false and confused theory-to teach us this lesson. We can learn it just by opening our hearts and minds and thinking critically about the challenges of living an ethical life."
+    },
+    {
+      "id": "text-624",
+      "text": "Wishful Thinking"
+    },
+    {
+      "id": "text-625",
+      "text": "Once, as a Little Leaguer, one of the authors was thrown out at the plate in a foolish attempt to stretch a triple into a home run, possibly costing the team the game. Angry and disappointed, he refused to believe that he had really been thrown out. 'I was safe by a mile,' he said plaintively to his disbelieving coaches and teammates. It was only years later, when he was an adult, that he could admit to himself that he really had been out-out, in fact, by a mile."
+    },
+    {
+      "id": "text-626",
+      "text": "Have you ever been guilty of wishful thinking-believing something not because you had good evidence for it but simply because you wished it were true? If so, you're not alone.  Throughout human history, reason has done battle with wishful thinking and has usually come out the loser."
+    },
+    {
+      "id": "text-627",
+      "text": "People fear the unknown and invent comforting myths to render the universe less hostile and more predictable. They fear death and listen credulously to stories of healing crystals, quack cures, and communication with the dead.  They fantasize about possessing extraordinary personal powers and accept uncritically accounts of psychic prediction, levitation, and ESP . They delight in tales of the marvelous and the uncanny, and they buy mass-market tabloids that feature headlines such as  'Spiritual Sex Channeler: Medium Helps Grieving Widows Make Love to their Dead Husbands.' 19 They kid themselves into thinking, 'It can't happen to me,' and then fi  nd themselves dealing with the consequences of unwanted pregnancies, drunk-driving convictions, drug addiction, or AIDS."
+    },
+    {
+      "id": "text-628",
+      "text": "EXERCISE 1.5"
+    },
+    {
+      "id": "text-629",
+      "text": "  Have you ever been guilty of self-interested thinking, self-serving bias, group bias, conformism, or wishful thinking? Without embarrassing yourself too much, discuss these critical thinking lapses in groups of three or four, then share with the class whatever examples you'd like to discuss."
+    },
+    {
+      "id": "text-630",
+      "text": "Characteristics of a Critical Thinker"
+    },
+    {
+      "id": "text-631",
+      "text": "25"
+    },
+    {
+      "id": "text-632",
+      "text": "II.  This textbook gives a number of examples of self-interested   thinking, self-serving bias, group bias, conformism, and wishful thinking. Jot down at least two additional examples of each of these fi  ve critical thinking hindrances. Divide into groups of three or four, discuss your examples with the group, and share what you think are the best examples with the class as a whole."
+    },
+    {
+      "id": "text-633",
+      "text": "CHARACTERISTICS OF A CRITICAL THINKER"
+    },
+    {
+      "id": "text-634",
+      "text": "So far in this chapter, we have discussed (1) the nature of critical thinking; (2) key critical thinking standards such as clarity, precision, accuracy, and fairness; (3) the benefi  ts of critical thinking; and (4) some major impediments to critical  thinking,  including  egocentrism,  sociocentrism,  relativistic  thinking, unwarranted assumptions, and wishful thinking. With this as background, we are now in a position to offer a general profi  le of a critical thinker.  The following list contrasts some of the key intellectual traits of critical thinkers with the relevant traits of uncritical thinkers. 20"
+    },
+    {
+      "id": "text-635",
+      "text": "Critical  Thinkers . . ."
+    },
+    {
+      "id": "text-636",
+      "text": "Have a passionate drive for   clarity precision, accuracy, and other critical thinking standards."
+    },
+    {
+      "id": "text-637",
+      "text": "Are sensitive to ways in which critical thinking can be skewed by egocentrism, sociocentrism, wishful thinking, and other   impediments."
+    },
+    {
+      "id": "text-638",
+      "text": "Are skilled at understanding, analyzing, and evaluating   arguments and viewpoints."
+    },
+    {
+      "id": "text-639",
+      "text": "Reason logically and draw appropriate conclusions from evidence and data."
+    },
+    {
+      "id": "text-640",
+      "text": "Are intellectually honest with themselves, acknowledging what they don't know and   recognizing their limitations."
+    },
+    {
+      "id": "text-641",
+      "text": "Listen open-mindedly to opposing points of view and welcome criticisms of beliefs and assumptions."
+    },
+    {
+      "id": "text-642",
+      "text": "Uncritical  Thinkers . . ."
+    },
+    {
+      "id": "text-643",
+      "text": "Often think in ways that are unclear,   imprecise, and inaccurate."
+    },
+    {
+      "id": "text-644",
+      "text": "Often fall prey to egocentrism, sociocentrism, relativistic thinking,   unwarranted assumptions, and   wishful thinking"
+    },
+    {
+      "id": "text-645",
+      "text": "Often misunderstand or evaluate   unfairly arguments and viewpoints."
+    },
+    {
+      "id": "text-646",
+      "text": "Think illogically and draw unsupported conclusions from evidence and data."
+    },
+    {
+      "id": "text-647",
+      "text": "Pretend they know more than they do and ignore their limitations."
+    },
+    {
+      "id": "text-648",
+      "text": "Are closed-minded and resist criticisms of beliefs and assumptions."
+    },
+    {
+      "id": "text-649",
+      "text": "What is the the world? To hardest task in think. -Ralph Waldo Emerson"
+    },
+    {
+      "id": "text-650",
+      "text": "26"
+    },
+    {
+      "id": "text-651",
+      "text": "CHAPTER 1 Introduction to Critical Thinking"
+    },
+    {
+      "id": "text-652",
+      "text": "Character is destiny. -Heraclitus"
+    },
+    {
+      "id": "text-653",
+      "text": "To become a critical thinker is not, in the end, to be the same person you are now, only with better abilities; it is, in an important sense, to become a   different person. -Gerald Nosich"
+    },
+    {
+      "id": "text-654",
+      "text": "Base their beliefs on facts and evidence rather than on personal preference or self-interest."
+    },
+    {
+      "id": "text-655",
+      "text": "Are aware of the biases and preconceptions that shape the way they perceive the world."
+    },
+    {
+      "id": "text-656",
+      "text": "Think independently and are not afraid to disagree with group opinion."
+    },
+    {
+      "id": "text-657",
+      "text": "Are able to get to the heart of an issue or a problem, without being distracted by details."
+    },
+    {
+      "id": "text-658",
+      "text": "Have the intellectual courage to face and assess fairly ideas that challenge even their most basic beliefs."
+    },
+    {
+      "id": "text-659",
+      "text": "Pursue truth and are curious about a wide range of issues."
+    },
+    {
+      "id": "text-660",
+      "text": "Have the intellectual perseverance to pursue insights or truths despite obstacles or diffi  culties"
+    },
+    {
+      "id": "text-661",
+      "text": "Often base beliefs on mere personal preference or selfinterest."
+    },
+    {
+      "id": "text-662",
+      "text": "Lack awareness of their own biases and preconceptions."
+    },
+    {
+      "id": "text-663",
+      "text": "Tend to engage in 'groupthink,' uncritically following the beliefs and values of the crowd. Are easily distracted and lack the ability to zero in on the essence of an issue or a problem. Fear and resist ideas that challenge their basic beliefs."
+    },
+    {
+      "id": "text-664",
+      "text": "Are often relatively indifferent to truth and lack curiosity. Tend not to persevere when they encounter intellectual obstacles or diffi  culties."
+    },
+    {
+      "id": "text-665",
+      "text": "A course in critical thinking is like  most  other  things  in  life: Y ou  get out of it what you put into it. If you approach critical thinking as a chore-a pointless general education requirement you need to get out of the way before you can turn to more 'relevant' courses in your major-a chore it will be. On the other hand, if you approach critical thinking as an opportunity to learn habits of disciplined thinking that are vital to success in school, in your career, and in your life as a liberally educated person, critical thinking can be a rewarding and even transformative experience."
+    },
+    {
+      "id": "text-666",
+      "text": "EXERCISE 1.6"
+    },
+    {
+      "id": "text-667",
+      "text": "I.   Review the list of critical thinking traits on pages 25-26, then write a 250-word essay in which you address the following questions:  Which of the traits listed do you think is your strongest critical thinking trait?  Why?  Which is your weakest?  Why? What could you do to improve in this latter regard? Be specifi  c and realistic."
+    },
+    {
+      "id": "text-668",
+      "text": "II.   In groups of three or four, defi  ne the following critical thinking traits: intellectual honesty, open-mindedness, fair-mindedness, intellectual courage, and intellectual perseverance. (See the list of critical thinking traits on pages 25-26 for some broad hints.) Give an example of each."
+    },
+    {
+      "id": "text-669",
+      "text": "III.  In groups of three or four, think of examples, either from your experience or from your knowledge of current events or history, of individuals who possess, or did possess, the quality of intellectual courage to an unusual degree.  What about"
+    },
+    {
+      "id": "text-670",
+      "text": "Summary"
+    },
+    {
+      "id": "text-671",
+      "text": "27"
+    },
+    {
+      "id": "text-672",
+      "text": "them leads you to think of them as being especially intellectually courageous? Do the same for the qualities of open-mindedness, intellectual honesty, and intellectual perseverance. Be prepared to share your group's best examples with the class."
+    },
+    {
+      "id": "text-673",
+      "text": "SUMMARY"
+    },
+    {
+      "id": "text-674",
+      "text": "Critical thinking is the general term given to a wide range of cognitive skills and intellectual dispositions needed to effectively identify, analyze, and evaluate arguments and truth claims; to discover and overcome personal preconceptions and biases; to formulate and present convincing reasons in support of conclusions; and to make reasonable, intelligent decisions about what to believe and what to do. It is disciplined thinking governed by clear intellectual standards that have proven their value over the course of human history. Among the most important of these intellectual standards are clarity , precision, accuracy , relevance, consistency , logical correctness, completeness, and fairness."
+    },
+    {
+      "id": "text-675",
+      "text": "   Critical thinking is benefi  cial for many reasons. It can help students do better in school by improving their ability to understand, construct, and criticize arguments. It can help people succeed in their careers by improving their ability to solve problems, think creatively, and communicate their ideas clearly and effectively . It can also reduce the likelihood of making serious mistakes in important personal decisions, promote democratic processes by improving the quality of public decision making, and liberate and empower individuals by freeing them from the unexamined assumptions, dogmas, and prejudices of their upbringing, their society, and their age."
+    },
+    {
+      "id": "text-676",
+      "text": "   Major barriers to critical thinking include egocentrism, sociocentrism, unwarranted assumptions, relativistic thinking, and wishful thinking. Egocentrism is the tendency to see reality as centered on oneself.  T wo common forms of egocentrism are self-interested thinking (the tendency to accept and defend beliefs that accord with one's own self-interest) and self-serving bias (the tendency to overrate oneself)."
+    },
+    {
+      "id": "text-677",
+      "text": "Sociocentrism is group-centered thinking. T wo common varieties of sociocentrism are group bias (the tendency to see one's culture or group as being better than others) and conformism (the tendency to conform, often unthinkingly, to authority or to group standards of conduct and   belief)."
+    },
+    {
+      "id": "text-678",
+      "text": "Unwarranted assumptions are things we take for granted without good reason. Often, unwarranted assumptions take the form of stereotypes. Stereotypes are generalizations about a group of people in which identical characteristics are assigned to all or virtually all members of the group, often without regard to whether such attributions are   accurate."
+    },
+    {
+      "id": "text-679",
+      "text": "To learn is to face transformation. -Parker J. Palmer"
+    },
+    {
+      "id": "text-680",
+      "text": "28"
+    },
+    {
+      "id": "text-681",
+      "text": "CHAPTER 1 Introduction to Critical Thinking"
+    },
+    {
+      "id": "text-682",
+      "text": "Relativistic thinking is thinking that is based on the idea that there is no 'objective' or 'absolute' truth because truth is simply a matter of opinion. The most popular form of relativism is moral relativism, which holds that what is morally right and good varies from individual to individual ( moral subjectivism ) or from culture to culture ( cultural moral relativism )."
+    },
+    {
+      "id": "text-683",
+      "text": "Wishful thinking is believing something because it makes one feel good, not because there is good reason for thinking that it is true."
+    },
+    {
+      "id": "text-684",
+      "text": "   Critical thinkers exhibit a number of traits that distinguish them from uncritical thinkers.   Among the most important of these traits are a passionate drive for clarity , precision, accuracy , and other intellectual standards that characterize careful, disciplined thinking; a sensitivity to the ways in which critical thinking can be skewed by egocentrism, wishful thinking, and other psychological obstacles to rational belief; honesty and intellectual humility; open-mindedness; intellectual courage; love of truth; and intellectual perseverance."
+    },
+    {
+      "id": "text-685",
+      "text": "CHAPTER 2"
+    },
+    {
+      "id": "text-686",
+      "text": "RECOGNIZING ARGUMENTS"
+    },
+    {
+      "id": "text-687",
+      "text": "As we saw in the previous chapter, critical thinking is centrally concerned with reasons: identifying  reasons,  evaluating  reasons,  and  giving  reasons.  In critical thinking, passages that present reasons for a claim are called arguments. In this chapter we explore the concept of an argument and explain how to distinguish arguments from nonarguments."
+    },
+    {
+      "id": "text-688",
+      "text": "WHAT IS AN ARGUMENT?"
+    },
+    {
+      "id": "text-689",
+      "text": "When people hear the word argument, they  usually  think  of  some  kind  of quarrel or shouting match. In critical thinking, however, an argument is simply a claim defended with reasons."
+    },
+    {
+      "id": "text-690",
+      "text": "Arguments are composed of one or more premises and a conclusion. Premises are statements in an argument offered as evidence or reasons why we should accept another statement, the conclusion. The conclusion is the statement in an argument that the premises are intended to prove or support. An argument, accordingly, is a group of statements, one or more of which (called the premises) are intended to prove or support another statement (called the conclusion)."
+    },
+    {
+      "id": "text-691",
+      "text": "A statement is a sentence that can be viewed as either true or false. 1 Here are some examples of statements:"
+    },
+    {
+      "id": "text-692",
+      "text": "Red is a color. Canada is in South America. God does not exist. Abortion is morally wrong."
+    },
+    {
+      "id": "text-693",
+      "text": "Some of these statements are clearly true, some are clearly false, and some are controversial. Each of them is a statement, however, because each can be prefaced with the phrase 'It is true that' or 'It is false that. '"
+    },
+    {
+      "id": "text-694",
+      "text": "29"
+    },
+    {
+      "id": "text-695",
+      "text": "30"
+    },
+    {
+      "id": "text-696",
+      "text": "CHAPTER 2 Recognizing Arguments"
+    },
+    {
+      "id": "text-697",
+      "text": "Four  things  should  be  noted  about  statements.  First,  a  sentence  may be used to express more than one statement. For example, the grammatical sentence"
+    },
+    {
+      "id": "text-698",
+      "text": "Roses are red and violets are blue"
+    },
+    {
+      "id": "text-699",
+      "text": "expresses two distinct statements ('roses are red' and 'violets are blue'). Each of these is a statement because each is capable of standing alone as a declarative sentence."
+    },
+    {
+      "id": "text-700",
+      "text": "Second,  a  statement  can  sometimes  be  expressed  as  a  phrase  or  an  incomplete clause, rather than as a complete declarative sentence. Consider the sentence"
+    },
+    {
+      "id": "text-701",
+      "text": "With mortgage interest rates at thirty-year lows, you owe it to yourself to consider refi  nancing your home. (radio ad)"
+    },
+    {
+      "id": "text-702",
+      "text": "Grammatically, this is a single declarative sentence. The speaker's intent, however, is clearly to defend one assertion ('Y ou owe it to yourself to consider refi  nancing your home') on the basis of another ('Mortgage interest rates are at thirty-year lows').  The fact that we have to rephrase the sentence slightly to make this explicit should not obscure the fact that two statements are being offered rather than one."
+    },
+    {
+      "id": "text-703",
+      "text": "Third, not all sentences are statements, that is, sentences that either assert or deny that something is the case. Here are some examples of sentences that are not statements:"
+    },
+    {
+      "id": "text-704",
+      "text": "What time is it? (question) Hi, Dad! (greeting) Close the window! (command) Please send me your current catalog. (request) Let's go to Paris for our anniversary. (proposal) Insert tab A into slot B. (instruction) Oh, my goodness! (exclamation)"
+    },
+    {
+      "id": "text-705",
+      "text": "None of  these  is  a  statement  because  none  of  them  asserts  or  denies  that anything is the case. None says, in effect, 'This is a fact. Accept this; it is true. ' Consequently, sentences like these are not parts of arguments."
+    },
+    {
+      "id": "text-706",
+      "text": "Finally,  statements  can  be  about  subjective  matters  of  personal experience  as  well  as  objectively  verifi  able  matters  of  fact.  If  I  say,  for example,"
+    },
+    {
+      "id": "text-707",
+      "text": "I feel a slight twinge in my left knee"
+    },
+    {
+      "id": "text-708",
+      "text": "this is a statement because it is either true or false (I might be lying, after all), even though other people may have no way of verifying whether I am telling the truth."
+    },
+    {
+      "id": "text-709",
+      "text": "What Is an Argument?"
+    },
+    {
+      "id": "text-710",
+      "text": "31"
+    },
+    {
+      "id": "text-711",
+      "text": "Not all sentences, however, are as they appear. Some sentences that look like nonstatements are actually statements and can be used in arguments. Here are two examples:"
+    },
+    {
+      "id": "text-712",
+      "text": "Alyssa, you should quit smoking. Don't you realize how bad that is for your health?"
+    },
+    {
+      "id": "text-713",
+      "text": "Commencement address: Do not read beauty magazines. They will only make you feel ugly. (Mary Schmich)"
+    },
+    {
+      "id": "text-714",
+      "text": "The fi  rst example contains a rhetorical question. A rhetorical question is a sentence that has the grammatical form of a question but is meant to be understood as a statement. In our example, the person asking the question isn't really looking for information. She's making an assertion: that smoking is very bad for one's health. This assertion is offered as a reason (premise) to support the conclusion that Alyssa should quit smoking."
+    },
+    {
+      "id": "text-715",
+      "text": "The second example includes an ought imperative, that is,  a sentence that has the form of an imperative or command but is intended to assert a value or ought judgment about what is good or bad or right or wrong. Grammatically, 'Do not read beauty magazines' looks like a command or suggestion. In this context, however, the speaker is clearly making an assertion: that you shouldn't read beauty magazines. Her statement that reading such magazines will only make you feel ugly is offered as a reason to support this value judgment."
+    },
+    {
+      "id": "text-716",
+      "text": "How can we tell when a sentence that looks like a command or suggestion is really an ought imperative? The key question to ask is this: Can we accurately rephrase the sentence so that it refers to what someone should or ought to do? If we can, the sentence should be regarded as a statement."
+    },
+    {
+      "id": "text-717",
+      "text": "Consider two further examples. Suppose a drill sergeant says to a new recruit,"
+    },
+    {
+      "id": "text-718",
+      "text": "Close that window, soldier! It's freezing in here!"
+    },
+    {
+      "id": "text-719",
+      "text": "In this context it is clear that the sergeant is issuing an order rather than expressing an ought judgment ('Y ou ought to close that window, soldier!'). On the other hand, if one roommate were to say to another,"
+    },
+    {
+      "id": "text-720",
+      "text": "Don't blow-dry your hair in the tub, Bert! You could electrocute yourself!"
+    },
+    {
+      "id": "text-721",
+      "text": "it is likely that the roommate is expressing an ought judgment ('Y ou shouldn't blow-dry your hair in the tub!'), rather than issuing an order or making a mere suggestion."
+    },
+    {
+      "id": "text-722",
+      "text": "As these examples make clear, it is always important to consider the context in which an expression is used. A sentence such as 'Eat your vegetables' might be a command (nonstatement) in one context and an ought imperative (statement) in another."
+    },
+    {
+      "id": "text-723",
+      "text": "To recap: Imperative sentences are not statements if they are intended as orders, suggestions, proposals, or exhortations. They are statements if they are intended as pieces of advice or value judgments about what someone ought or ought not to do."
+    },
+    {
+      "id": "text-724",
+      "text": "32"
+    },
+    {
+      "id": "text-725",
+      "text": "CHAPTER 2 Recognizing Arguments"
+    },
+    {
+      "id": "text-726",
+      "text": "Critical Thinking Lapse"
+    },
+    {
+      "id": "text-727",
+      "text": "A nineteen-year-old man was hospitalized in Salt Lake City after undertaking a personal investigation into the eternal question of whether it is possible to fi  re a .22-caliber bullet by placing it inside a straw and striking it with a hammer.   Answer: Sometimes (including this time); it went off and hit him in the stomach. 2"
+    },
+    {
+      "id": "text-728",
+      "text": "EXERCISE 2.1"
+    },
+    {
+      "id": "text-729",
+      "text": "  Determine whether, in typical contexts, the following sentences are or are not statements. Exercises marked with the icon ( ) are answered in the back of the book."
+    },
+    {
+      "id": "text-730",
+      "text": "   Capital punishment is wrong."
+    },
+    {
+      "id": "text-731",
+      "text": "   Can vegetarians eat animal crackers? (George Carlin)"
+    },
+    {
+      "id": "text-732",
+      "text": "   Ted Williams is the greatest hitter in baseball history."
+    },
+    {
+      "id": "text-733",
+      "text": "   What do you say we stop at the next rest stop?"
+    },
+    {
+      "id": "text-734",
+      "text": "   Abraham Lincoln was the fi  rst president of the United States."
+    },
+    {
+      "id": "text-735",
+      "text": "   Let's party!"
+    },
+    {
+      "id": "text-736",
+      "text": "   Great!"
+    },
+    {
+      "id": "text-737",
+      "text": "   Keep off the grass. (sign)"
+    },
+    {
+      "id": "text-738",
+      "text": "   If Sally calls, tell her I'm at the library ."
+    },
+    {
+      "id": "text-739",
+      "text": "   I hope Peter likes his new job."
+    },
+    {
+      "id": "text-740",
+      "text": "   Can't you see that pornography demeans women?"
+    },
+    {
+      "id": "text-741",
+      "text": "   Holy cow!"
+    },
+    {
+      "id": "text-742",
+      "text": "   Please print your name legibly."
+    },
+    {
+      "id": "text-743",
+      "text": "  What will it profi  t a man, if he gains the whole world and forfeits his life? (Matt. 16:26)"
+    },
+    {
+      "id": "text-744",
+      "text": "  Y ou want mayo on that, right?"
+    },
+    {
+      "id": "text-745",
+      "text": "  What a crock!"
+    },
+    {
+      "id": "text-746",
+      "text": "   Give me a call if you have trouble downloading the fi  le."
+    },
+    {
+      "id": "text-747",
+      "text": "   Blondes are more attractive than brunettes."
+    },
+    {
+      "id": "text-748",
+      "text": "   I'll have a cheeseburger and fries, please. (said to a fast-food restaurant employee)"
+    },
+    {
+      "id": "text-749",
+      "text": "   Give us this day our daily bread. (said in prayer)"
+    },
+    {
+      "id": "text-750",
+      "text": "   Smoke 'em if you've got 'em."
+    },
+    {
+      "id": "text-751",
+      "text": "   Mi casa es su casa."
+    },
+    {
+      "id": "text-752",
+      "text": "   Don't you realize how silly that hat looks?"
+    },
+    {
+      "id": "text-753",
+      "text": "  What's love but a secondhand emotion? (Tina Turner)"
+    },
+    {
+      "id": "text-754",
+      "text": "  Yikes!"
+    },
+    {
+      "id": "text-755",
+      "text": "  Determine whether the following passages do or do not contain ought imperatives."
+    },
+    {
+      "id": "text-756",
+      "text": "   Be nice to your kids. They'll choose your nursing home. (bumper sticker)"
+    },
+    {
+      "id": "text-757",
+      "text": "Identifying Premises and Conclusions"
+    },
+    {
+      "id": "text-758",
+      "text": "33"
+    },
+    {
+      "id": "text-759",
+      "text": "   Toby, never throw a pen at your sister!  Y ou could put an eye out! (said by Toby's mother)"
+    },
+    {
+      "id": "text-760",
+      "text": "   Never raise your hands to your kids. It leaves your groin unprotected. (George Carlin)"
+    },
+    {
+      "id": "text-761",
+      "text": "   If you consume three or more alcoholic drinks every day, ask your doctor whether you should take ibuprofen or other pain relievers/fever reducers. Ibuprofen may cause stomach bleeding. (label)"
+    },
+    {
+      "id": "text-762",
+      "text": "   Why don't we eat at El Grande Burrito tonight. I feel like Mexican."
+    },
+    {
+      "id": "text-763",
+      "text": "   If you do not get your fi  rst meal service choice, please do not be distressed, as all our entrées taste very much the same. (fl  ight attendant)"
+    },
+    {
+      "id": "text-764",
+      "text": "   Turn off your engine when waiting to pick up the kids. Idling longer than ten seconds in park uses more gas than restarting the car. (Al Gore)"
+    },
+    {
+      "id": "text-765",
+      "text": "   In batting practice you must make a point of leaving the bad pitches alone. You don't want your refl  exes to get into bad habits. (Mickey Mantle)"
+    },
+    {
+      "id": "text-766",
+      "text": "   Don't bother buying premium gas if your car specifi  es regular. It won't make your car go faster or operate more effi  ciently-and it's about 14 percent more expensive. ( Consumer Reports advertising brochure)"
+    },
+    {
+      "id": "text-767",
+      "text": "   Up, sluggard, and waste not life; in the grave will be sleeping enough. (Benjamin Franklin)"
+    },
+    {
+      "id": "text-768",
+      "text": "   I never use a whistle in practice. I want the players to get used to reacting to my voice-just like in a real game. (basketball coach Mike Krzyzewski)"
+    },
+    {
+      "id": "text-769",
+      "text": "   Associate not with evil men, lest you increase their number. (George Herbert)"
+    },
+    {
+      "id": "text-770",
+      "text": "   If you play [poker] enough, accept that from time to time you are going to go bust, because from time to time, everyone, even the best of the best, does. (Doc Holliday)"
+    },
+    {
+      "id": "text-771",
+      "text": "   O Lord, won't you buy me a Mercedes Benz? My friends all drive Porsches; I must make amends. (  Janis Joplin)"
+    },
+    {
+      "id": "text-772",
+      "text": "   Borrow money from pessimists-they don't expect it back. (Steven Wright)"
+    },
+    {
+      "id": "text-773",
+      "text": "IDENTIFYING PREMISES AND CONCLUSIONS"
+    },
+    {
+      "id": "text-774",
+      "text": "In  identifying  premises  and  conclusions,  we  are  often  helped  by  indicator words. Indicator words are words or phrases that provide clues that premises or conclusions are being put forward. Premise indicators indicate that premises are being offered, and conclusion indicators indicate that conclusions are being   offered. Here are some common premise indicators:"
+    },
+    {
+      "id": "text-775",
+      "text": "since"
+    },
+    {
+      "id": "text-776",
+      "text": "because"
+    },
+    {
+      "id": "text-777",
+      "text": "for"
+    },
+    {
+      "id": "text-778",
+      "text": "given that"
+    },
+    {
+      "id": "text-779",
+      "text": "seeing that"
+    },
+    {
+      "id": "text-780",
+      "text": "considering that"
+    },
+    {
+      "id": "text-781",
+      "text": "inasmuch as"
+    },
+    {
+      "id": "text-782",
+      "text": "as"
+    }
+  ],
+  "tables": [
+    {
+      "id": "table-1",
+      "markdown": "self_ref='#/tables/0' parent=RefItem(cref='#/body') children=[] content_layer=<ContentLayer.BODY: 'body'> meta=None label=<DocItemLabel.DOCUMENT_INDEX: 'document_index'> prov=[ProvenanceItem(page_no=9, bbox=BoundingBox(l=121.0960693359375, t=530.1614151000977, r=460.46429443359375, b=34.3052978515625, coord_origin=<CoordOrigin.BOTTOMLEFT: 'BOTTOMLEFT'>), charspan=(0, 0))] source=[] comments=[] captions=[] references=[] footnotes=[] image=None data=TableData(table_cells=[TableCell(bbox=BoundingBox(l=123.0, t=127.66750000000002, r=425.5134999999999, b=139.33602996005334, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=0, end_row_offset_idx=1, start_col_offset_idx=0, end_col_offset_idx=1, text='CHAPTER 8 Evaluating Arguments and Truth Claims', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=439.009, t=129.31000000000006, r=454.94800000000004, b=138.817691078562, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=0, end_row_offset_idx=1, start_col_offset_idx=1, end_col_offset_idx=2, text='195', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=123.0, t=150.19900000000007, r=369.6889999999999, b=269.3360299600532, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=1, end_row_offset_idx=2, start_col_offset_idx=0, end_col_offset_idx=1, text=\"When Is an Argument a Good One? 195 What 'Good Argument' Does Not Mean 195 What 'Good Argument' Does Mean 196 When Is It Reasonable to Accept a Premise? 198 Refuting Arguments 203 Appendix: Sample Critical Essay 219 CHAPTER 9 A Little Categorical Logic\", column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=351.301, t=259.31, r=368.043, b=268.8176910785619, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=1, end_row_offset_idx=2, start_col_offset_idx=1, end_col_offset_idx=2, text='225', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=146.998, t=280.199, r=341.1686999999993, b=319.4057756315007, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=2, end_row_offset_idx=3, start_col_offset_idx=0, end_col_offset_idx=1, text='Categorical Statements 225 Translating into Standard Categorical Form Categorical Syllogisms 237', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=352.207, t=295.81699999999995, r=366.905, b=304.1904323922734, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=2, end_row_offset_idx=3, start_col_offset_idx=1, end_col_offset_idx=2, text='230', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=123.0, t=347.66749999999996, r=356.37999999999994, b=424.4057756315007, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=3, end_row_offset_idx=4, start_col_offset_idx=0, end_col_offset_idx=1, text='CHAPTER 10 A Little Propositional Logic Conjunction 253 Conjunction and Validity 256 Negation 261 Deeper Analysis of Negation and Conjunction', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=364.253, t=349.31, r=386.619, b=424.1904323922734, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=3, end_row_offset_idx=4, start_col_offset_idx=1, end_col_offset_idx=2, text='252 265', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=147.0, t=430.195, r=276.912, b=454.4057756315008, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=4, end_row_offset_idx=5, start_col_offset_idx=0, end_col_offset_idx=1, text='Disjunction 271 Conditional Statements 276', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=123.0, t=482.6675, r=347.71499999999986, b=554.4057756315008, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=5, end_row_offset_idx=6, start_col_offset_idx=0, end_col_offset_idx=1, text='CHAPTER 11 Inductive Reasoning 285 Introduction to Induction 285 Inductive Generalizations 286 Evaluating Inductive Generalizations 288 Opinion Polls and Inductive Generalizations', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=358.712, t=545.817, r=373.40999999999997, b=554.1904323922734, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=5, end_row_offset_idx=6, start_col_offset_idx=1, end_col_offset_idx=2, text='292', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=147.0, t=572.6949, r=333.8019999999999, b=621.9057756315008, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=6, end_row_offset_idx=7, start_col_offset_idx=0, end_col_offset_idx=1, text='Reference Class 300 Induction and Analogy 303 What Is an Analogy? 303 How Can We Argue by Analogy? 303', column_header=False, row_header=False, row_section=False, fillable=False)], num_rows=7, num_cols=2, grid=[[TableCell(bbox=BoundingBox(l=123.0, t=127.66750000000002, r=425.5134999999999, b=139.33602996005334, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=0, end_row_offset_idx=1, start_col_offset_idx=0, end_col_offset_idx=1, text='CHAPTER 8 Evaluating Arguments and Truth Claims', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=439.009, t=129.31000000000006, r=454.94800000000004, b=138.817691078562, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=0, end_row_offset_idx=1, start_col_offset_idx=1, end_col_offset_idx=2, text='195', column_header=False, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=BoundingBox(l=123.0, t=150.19900000000007, r=369.6889999999999, b=269.3360299600532, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=1, end_row_offset_idx=2, start_col_offset_idx=0, end_col_offset_idx=1, text=\"When Is an Argument a Good One? 195 What 'Good Argument' Does Not Mean 195 What 'Good Argument' Does Mean 196 When Is It Reasonable to Accept a Premise? 198 Refuting Arguments 203 Appendix: Sample Critical Essay 219 CHAPTER 9 A Little Categorical Logic\", column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=351.301, t=259.31, r=368.043, b=268.8176910785619, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=1, end_row_offset_idx=2, start_col_offset_idx=1, end_col_offset_idx=2, text='225', column_header=False, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=BoundingBox(l=146.998, t=280.199, r=341.1686999999993, b=319.4057756315007, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=2, end_row_offset_idx=3, start_col_offset_idx=0, end_col_offset_idx=1, text='Categorical Statements 225 Translating into Standard Categorical Form Categorical Syllogisms 237', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=352.207, t=295.81699999999995, r=366.905, b=304.1904323922734, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=2, end_row_offset_idx=3, start_col_offset_idx=1, end_col_offset_idx=2, text='230', column_header=False, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=BoundingBox(l=123.0, t=347.66749999999996, r=356.37999999999994, b=424.4057756315007, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=3, end_row_offset_idx=4, start_col_offset_idx=0, end_col_offset_idx=1, text='CHAPTER 10 A Little Propositional Logic Conjunction 253 Conjunction and Validity 256 Negation 261 Deeper Analysis of Negation and Conjunction', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=364.253, t=349.31, r=386.619, b=424.1904323922734, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=3, end_row_offset_idx=4, start_col_offset_idx=1, end_col_offset_idx=2, text='252 265', column_header=False, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=BoundingBox(l=147.0, t=430.195, r=276.912, b=454.4057756315008, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=4, end_row_offset_idx=5, start_col_offset_idx=0, end_col_offset_idx=1, text='Disjunction 271 Conditional Statements 276', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=None, row_span=1, col_span=1, start_row_offset_idx=4, end_row_offset_idx=5, start_col_offset_idx=1, end_col_offset_idx=2, text='', column_header=False, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=BoundingBox(l=123.0, t=482.6675, r=347.71499999999986, b=554.4057756315008, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=5, end_row_offset_idx=6, start_col_offset_idx=0, end_col_offset_idx=1, text='CHAPTER 11 Inductive Reasoning 285 Introduction to Induction 285 Inductive Generalizations 286 Evaluating Inductive Generalizations 288 Opinion Polls and Inductive Generalizations', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=358.712, t=545.817, r=373.40999999999997, b=554.1904323922734, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=5, end_row_offset_idx=6, start_col_offset_idx=1, end_col_offset_idx=2, text='292', column_header=False, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=BoundingBox(l=147.0, t=572.6949, r=333.8019999999999, b=621.9057756315008, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=6, end_row_offset_idx=7, start_col_offset_idx=0, end_col_offset_idx=1, text='Reference Class 300 Induction and Analogy 303 What Is an Analogy? 303 How Can We Argue by Analogy? 303', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=None, row_span=1, col_span=1, start_row_offset_idx=6, end_row_offset_idx=7, start_col_offset_idx=1, end_col_offset_idx=2, text='', column_header=False, row_header=False, row_section=False, fillable=False)]]) annotations=[]"
+    },
+    {
+      "id": "table-2",
+      "markdown": "self_ref='#/tables/1' parent=RefItem(cref='#/body') children=[] content_layer=<ContentLayer.BODY: 'body'> meta=None label=<DocItemLabel.TABLE: 'table'> prov=[ProvenanceItem(page_no=30, bbox=BoundingBox(l=72.1227798461914, t=592.8659362792969, r=403.8539733886719, b=328.50262451171875, coord_origin=<CoordOrigin.BOTTOMLEFT: 'BOTTOMLEFT'>), charspan=(0, 0))] source=[] comments=[] captions=[] references=[] footnotes=[] image=None data=TableData(table_cells=[TableCell(bbox=BoundingBox(l=293.4765, t=65.12240000000008, r=393.52049999999997, b=73.91450401188706, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=2, start_row_offset_idx=0, end_row_offset_idx=1, start_col_offset_idx=1, end_col_offset_idx=3, text='90% Confidence Range', column_header=True, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=304.00275, t=77.12390000000005, r=327.99525, b=85.91600401188703, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=1, end_row_offset_idx=2, start_col_offset_idx=1, end_col_offset_idx=2, text='LOW', column_header=True, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=359.553, t=77.12390000000005, r=387.45149999999995, b=85.91600401188703, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=1, end_row_offset_idx=2, start_col_offset_idx=2, end_col_offset_idx=3, text='HIGH', column_header=True, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=77.17649999999999, t=95.1209, r=230.05649999999986, b=103.91300401188698, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=2, end_row_offset_idx=3, start_col_offset_idx=0, end_col_offset_idx=1, text=\"1. Martin Luther King's age at death\", column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=94.81100000000004, r=340.5, b=104.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=2, end_row_offset_idx=3, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=94.81100000000004, r=402.25, b=104.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=2, end_row_offset_idx=3, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=77.17649999999999, t=113.12200000000007, r=220.14449999999988, b=121.91410401188705, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=3, end_row_offset_idx=4, start_col_offset_idx=0, end_col_offset_idx=1, text='2. Length of Nile River (in miles)', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=112.81100000000004, r=340.5, b=122.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=3, end_row_offset_idx=4, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=112.81100000000004, r=402.25, b=122.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=3, end_row_offset_idx=4, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=77.17649999999999, t=131.12200000000007, r=251.90699999999975, b=151.915604011887, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=4, end_row_offset_idx=5, start_col_offset_idx=0, end_col_offset_idx=1, text='3. Percentage of African Americans in the United States', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=142.81100000000004, r=340.5, b=152.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=4, end_row_offset_idx=5, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=142.81100000000004, r=402.25, b=152.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=4, end_row_offset_idx=5, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=77.17649999999999, t=161.12200000000007, r=254.5214999999999, b=169.91410401188705, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=5, end_row_offset_idx=6, start_col_offset_idx=0, end_col_offset_idx=1, text='4. Number of books in the OldTestament', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=160.81100000000004, r=340.5, b=170.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=5, end_row_offset_idx=6, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=160.81100000000004, r=402.25, b=170.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=5, end_row_offset_idx=6, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=77.17649999999999, t=179.12200000000007, r=225.59399999999988, b=187.9141040118871, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=6, end_row_offset_idx=7, start_col_offset_idx=0, end_col_offset_idx=1, text='5. Diameter of the moon (in miles)', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=178.81100000000004, r=340.5, b=188.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=6, end_row_offset_idx=7, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=178.81100000000004, r=402.25, b=188.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=6, end_row_offset_idx=7, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=77.17649999999999, t=197.122, r=223.96649999999988, b=217.91560401188713, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=7, end_row_offset_idx=8, start_col_offset_idx=0, end_col_offset_idx=1, text='6. Weight of an empty Boeing 747 (in pounds)', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=208.81100000000004, r=340.5, b=218.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=7, end_row_offset_idx=8, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=208.81100000000004, r=402.25, b=218.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=7, end_row_offset_idx=8, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=77.17649999999999, t=227.122, r=227.0429999999999, b=235.9141040118871, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=8, end_row_offset_idx=9, start_col_offset_idx=0, end_col_offset_idx=1, text='7. Current population of California', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=226.81100000000004, r=340.5, b=236.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=8, end_row_offset_idx=9, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=226.81100000000004, r=402.25, b=236.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=8, end_row_offset_idx=9, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=77.17649999999999, t=245.122, r=229.22699999999986, b=265.9156040118871, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=9, end_row_offset_idx=10, start_col_offset_idx=0, end_col_offset_idx=1, text='8. Year in whichWolfgang Amadeus Mozart was born', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=256.812, r=340.5, b=266.02277563150074, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=9, end_row_offset_idx=10, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=256.812, r=402.25, b=266.02277563150074, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=9, end_row_offset_idx=10, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=77.17649999999999, t=275.123, r=237.0494999999999, b=295.9166040118871, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=10, end_row_offset_idx=11, start_col_offset_idx=0, end_col_offset_idx=1, text='9. Air distance from London toTokyo (in miles)', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=286.812, r=340.5, b=296.02277563150074, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=10, end_row_offset_idx=11, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=286.812, r=402.25, b=296.02277563150074, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=10, end_row_offset_idx=11, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=72.0315, t=305.123, r=234.3719999999999, b=325.9166040118871, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=11, end_row_offset_idx=12, start_col_offset_idx=0, end_col_offset_idx=1, text='10. Deepest known point in the ocean (in feet)', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=316.812, r=398.37099999999975, b=326.02277563150074, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=11, end_row_offset_idx=12, start_col_offset_idx=1, end_col_offset_idx=2, text='__________ __________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=398.151, t=316.349427, r=404.15006999999997, b=321.4752236389302, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=11, end_row_offset_idx=12, start_col_offset_idx=2, end_col_offset_idx=3, text='11', column_header=False, row_header=False, row_section=False, fillable=False)], num_rows=12, num_cols=3, grid=[[TableCell(bbox=None, row_span=1, col_span=1, start_row_offset_idx=0, end_row_offset_idx=1, start_col_offset_idx=0, end_col_offset_idx=1, text='', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=293.4765, t=65.12240000000008, r=393.52049999999997, b=73.91450401188706, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=2, start_row_offset_idx=0, end_row_offset_idx=1, start_col_offset_idx=1, end_col_offset_idx=3, text='90% Confidence Range', column_header=True, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=293.4765, t=65.12240000000008, r=393.52049999999997, b=73.91450401188706, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=2, start_row_offset_idx=0, end_row_offset_idx=1, start_col_offset_idx=1, end_col_offset_idx=3, text='90% Confidence Range', column_header=True, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=None, row_span=1, col_span=1, start_row_offset_idx=1, end_row_offset_idx=2, start_col_offset_idx=0, end_col_offset_idx=1, text='', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=304.00275, t=77.12390000000005, r=327.99525, b=85.91600401188703, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=1, end_row_offset_idx=2, start_col_offset_idx=1, end_col_offset_idx=2, text='LOW', column_header=True, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=359.553, t=77.12390000000005, r=387.45149999999995, b=85.91600401188703, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=1, end_row_offset_idx=2, start_col_offset_idx=2, end_col_offset_idx=3, text='HIGH', column_header=True, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=BoundingBox(l=77.17649999999999, t=95.1209, r=230.05649999999986, b=103.91300401188698, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=2, end_row_offset_idx=3, start_col_offset_idx=0, end_col_offset_idx=1, text=\"1. Martin Luther King's age at death\", column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=94.81100000000004, r=340.5, b=104.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=2, end_row_offset_idx=3, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=94.81100000000004, r=402.25, b=104.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=2, end_row_offset_idx=3, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=BoundingBox(l=77.17649999999999, t=113.12200000000007, r=220.14449999999988, b=121.91410401188705, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=3, end_row_offset_idx=4, start_col_offset_idx=0, end_col_offset_idx=1, text='2. Length of Nile River (in miles)', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=112.81100000000004, r=340.5, b=122.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=3, end_row_offset_idx=4, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=112.81100000000004, r=402.25, b=122.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=3, end_row_offset_idx=4, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=BoundingBox(l=77.17649999999999, t=131.12200000000007, r=251.90699999999975, b=151.915604011887, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=4, end_row_offset_idx=5, start_col_offset_idx=0, end_col_offset_idx=1, text='3. Percentage of African Americans in the United States', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=142.81100000000004, r=340.5, b=152.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=4, end_row_offset_idx=5, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=142.81100000000004, r=402.25, b=152.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=4, end_row_offset_idx=5, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=BoundingBox(l=77.17649999999999, t=161.12200000000007, r=254.5214999999999, b=169.91410401188705, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=5, end_row_offset_idx=6, start_col_offset_idx=0, end_col_offset_idx=1, text='4. Number of books in the OldTestament', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=160.81100000000004, r=340.5, b=170.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=5, end_row_offset_idx=6, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=160.81100000000004, r=402.25, b=170.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=5, end_row_offset_idx=6, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=BoundingBox(l=77.17649999999999, t=179.12200000000007, r=225.59399999999988, b=187.9141040118871, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=6, end_row_offset_idx=7, start_col_offset_idx=0, end_col_offset_idx=1, text='5. Diameter of the moon (in miles)', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=178.81100000000004, r=340.5, b=188.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=6, end_row_offset_idx=7, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=178.81100000000004, r=402.25, b=188.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=6, end_row_offset_idx=7, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=BoundingBox(l=77.17649999999999, t=197.122, r=223.96649999999988, b=217.91560401188713, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=7, end_row_offset_idx=8, start_col_offset_idx=0, end_col_offset_idx=1, text='6. Weight of an empty Boeing 747 (in pounds)', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=208.81100000000004, r=340.5, b=218.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=7, end_row_offset_idx=8, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=208.81100000000004, r=402.25, b=218.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=7, end_row_offset_idx=8, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=BoundingBox(l=77.17649999999999, t=227.122, r=227.0429999999999, b=235.9141040118871, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=8, end_row_offset_idx=9, start_col_offset_idx=0, end_col_offset_idx=1, text='7. Current population of California', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=226.81100000000004, r=340.5, b=236.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=8, end_row_offset_idx=9, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=226.81100000000004, r=402.25, b=236.02177563150076, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=8, end_row_offset_idx=9, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=BoundingBox(l=77.17649999999999, t=245.122, r=229.22699999999986, b=265.9156040118871, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=9, end_row_offset_idx=10, start_col_offset_idx=0, end_col_offset_idx=1, text='8. Year in whichWolfgang Amadeus Mozart was born', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=256.812, r=340.5, b=266.02277563150074, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=9, end_row_offset_idx=10, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=256.812, r=402.25, b=266.02277563150074, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=9, end_row_offset_idx=10, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=BoundingBox(l=77.17649999999999, t=275.123, r=237.0494999999999, b=295.9166040118871, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=10, end_row_offset_idx=11, start_col_offset_idx=0, end_col_offset_idx=1, text='9. Air distance from London toTokyo (in miles)', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=286.812, r=340.5, b=296.02277563150074, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=10, end_row_offset_idx=11, start_col_offset_idx=1, end_col_offset_idx=2, text='__________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=347.25, t=286.812, r=402.25, b=296.02277563150074, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=10, end_row_offset_idx=11, start_col_offset_idx=2, end_col_offset_idx=3, text='__________', column_header=False, row_header=False, row_section=False, fillable=False)], [TableCell(bbox=BoundingBox(l=72.0315, t=305.123, r=234.3719999999999, b=325.9166040118871, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=11, end_row_offset_idx=12, start_col_offset_idx=0, end_col_offset_idx=1, text='10. Deepest known point in the ocean (in feet)', column_header=False, row_header=True, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=285.5, t=316.812, r=398.37099999999975, b=326.02277563150074, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=11, end_row_offset_idx=12, start_col_offset_idx=1, end_col_offset_idx=2, text='__________ __________', column_header=False, row_header=False, row_section=False, fillable=False), TableCell(bbox=BoundingBox(l=398.151, t=316.349427, r=404.15006999999997, b=321.4752236389302, coord_origin=<CoordOrigin.TOPLEFT: 'TOPLEFT'>), row_span=1, col_span=1, start_row_offset_idx=11, end_row_offset_idx=12, start_col_offset_idx=2, end_col_offset_idx=3, text='11', column_header=False, row_header=False, row_section=False, fillable=False)]]) annotations=[]"
+    }
+  ],
+  "pictures": [
+    {
+      "id": "image-1",
+      "caption": "<bound method FloatingItem.caption_text of PictureItem(self_ref='#/pictures/0', parent=RefItem(cref='#/body'), children=[], content_layer=<ContentLayer.BODY: 'body'>, meta=None, label=<DocItemLabel.PICTURE: 'picture'>, prov=[ProvenanceItem(page_no=1, bbox=BoundingBox(l=128.8635711669922, t=498.33985900878906, r=394.74383544921875, b=103.92498779296875, coord_origin=<CoordOrigin.BOTTOMLEFT: 'BOTTOMLEFT'>), charspan=(0, 0))], source=[], comments=[], captions=[], references=[], footnotes=[], image=None, annotations=[])>",
+      "image_path": ""
+    },
+    {
+      "id": "image-2",
+      "caption": "<bound method FloatingItem.caption_text of PictureItem(self_ref='#/pictures/1', parent=RefItem(cref='#/body'), children=[RefItem(cref='#/texts/7'), RefItem(cref='#/texts/8')], content_layer=<ContentLayer.BODY: 'body'>, meta=None, label=<DocItemLabel.PICTURE: 'picture'>, prov=[ProvenanceItem(page_no=2, bbox=BoundingBox(l=215.97817993164062, t=121.93109130859375, r=315.60980224609375, b=71.715087890625, coord_origin=<CoordOrigin.BOTTOMLEFT: 'BOTTOMLEFT'>), charspan=(0, 0))], source=[], comments=[], captions=[], references=[], footnotes=[], image=None, annotations=[])>",
+      "image_path": ""
+    },
+    {
+      "id": "image-3",
+      "caption": "<bound method FloatingItem.caption_text of PictureItem(self_ref='#/pictures/2', parent=RefItem(cref='#/body'), children=[RefItem(cref='#/texts/9')], content_layer=<ContentLayer.BODY: 'body'>, meta=None, label=<DocItemLabel.PICTURE: 'picture'>, prov=[ProvenanceItem(page_no=3, bbox=BoundingBox(l=37.713321685791016, t=597.7892608642578, r=129.2114715576172, b=551.4721221923828, coord_origin=<CoordOrigin.BOTTOMLEFT: 'BOTTOMLEFT'>), charspan=(0, 0))], source=[], comments=[], captions=[], references=[], footnotes=[], image=None, annotations=[])>",
+      "image_path": ""
+    },
+    {
+      "id": "image-4",
+      "caption": "<bound method FloatingItem.caption_text of PictureItem(self_ref='#/pictures/3', parent=RefItem(cref='#/body'), children=[RefItem(cref='#/texts/56')], content_layer=<ContentLayer.BODY: 'body'>, meta=None, label=<DocItemLabel.PICTURE: 'picture'>, prov=[ProvenanceItem(page_no=6, bbox=BoundingBox(l=126.8476333618164, t=656.274448633194, r=353.67034912109375, b=445.71360778808594, coord_origin=<CoordOrigin.BOTTOMLEFT: 'BOTTOMLEFT'>), charspan=(0, 0))], source=[], comments=[], captions=[], references=[], footnotes=[], image=None, annotations=[])>",
+      "image_path": ""
+    },
+    {
+      "id": "image-5",
+      "caption": "<bound method FloatingItem.caption_text of PictureItem(self_ref='#/pictures/4', parent=RefItem(cref='#/body'), children=[RefItem(cref='#/texts/131')], content_layer=<ContentLayer.BODY: 'body'>, meta=None, label=<DocItemLabel.PICTURE: 'picture'>, prov=[ProvenanceItem(page_no=14, bbox=BoundingBox(l=126.85750579833984, t=656.3684430122375, r=353.60137939453125, b=444.24468994140625, coord_origin=<CoordOrigin.BOTTOMLEFT: 'BOTTOMLEFT'>), charspan=(0, 0))], source=[], comments=[], captions=[], references=[], footnotes=[], image=None, annotations=[])>",
+      "image_path": ""
+    },
+    {
+      "id": "image-6",
+      "caption": "<bound method FloatingItem.caption_text of PictureItem(self_ref='#/pictures/5', parent=RefItem(cref='#/body'), children=[], content_layer=<ContentLayer.BODY: 'body'>, meta=None, label=<DocItemLabel.PICTURE: 'picture'>, prov=[ProvenanceItem(page_no=22, bbox=BoundingBox(l=70.84757995605469, t=597.8975410461426, r=111.37710571289062, b=569.2603759765625, coord_origin=<CoordOrigin.BOTTOMLEFT: 'BOTTOMLEFT'>), charspan=(0, 0))], source=[], comments=[], captions=[], references=[], footnotes=[], image=None, annotations=[])>",
+      "image_path": ""
+    },
+    {
+      "id": "image-7",
+      "caption": "<bound method FloatingItem.caption_text of PictureItem(self_ref='#/pictures/6', parent=RefItem(cref='#/body'), children=[RefItem(cref='#/texts/334'), RefItem(cref='#/texts/335'), RefItem(cref='#/texts/336'), RefItem(cref='#/texts/337'), RefItem(cref='#/texts/338'), RefItem(cref='#/texts/339'), RefItem(cref='#/texts/340'), RefItem(cref='#/texts/341'), RefItem(cref='#/texts/342'), RefItem(cref='#/texts/343'), RefItem(cref='#/texts/344'), RefItem(cref='#/texts/345'), RefItem(cref='#/texts/346'), RefItem(cref='#/texts/347'), RefItem(cref='#/texts/348'), RefItem(cref='#/texts/349'), RefItem(cref='#/texts/350'), RefItem(cref='#/texts/351'), RefItem(cref='#/texts/352'), RefItem(cref='#/texts/353'), RefItem(cref='#/texts/354'), RefItem(cref='#/texts/355'), RefItem(cref='#/texts/356'), RefItem(cref='#/texts/357'), RefItem(cref='#/texts/358'), RefItem(cref='#/texts/359'), RefItem(cref='#/texts/360'), RefItem(cref='#/texts/361'), RefItem(cref='#/texts/362'), RefItem(cref='#/texts/363'), RefItem(cref='#/texts/364'), RefItem(cref='#/texts/365'), RefItem(cref='#/texts/366')], content_layer=<ContentLayer.BODY: 'body'>, meta=None, label=<DocItemLabel.PICTURE: 'picture'>, prov=[ProvenanceItem(page_no=25, bbox=BoundingBox(l=124.01837921142578, t=593.548038482666, r=458.815185546875, b=129.04010009765625, coord_origin=<CoordOrigin.BOTTOMLEFT: 'BOTTOMLEFT'>), charspan=(0, 0))], source=[], comments=[], captions=[], references=[], footnotes=[], image=None, annotations=[])>",
+      "image_path": ""
+    },
+    {
+      "id": "image-8",
+      "caption": "<bound method FloatingItem.caption_text of PictureItem(self_ref='#/pictures/7', parent=RefItem(cref='#/body'), children=[RefItem(cref='#/texts/426')], content_layer=<ContentLayer.BODY: 'body'>, meta=None, label=<DocItemLabel.PICTURE: 'picture'>, prov=[ProvenanceItem(page_no=28, bbox=BoundingBox(l=418.88360595703125, t=307.1258544921875, r=492.70477294921875, b=229.835205078125, coord_origin=<CoordOrigin.BOTTOMLEFT: 'BOTTOMLEFT'>), charspan=(0, 0))], source=[], comments=[], captions=[], references=[], footnotes=[], image=None, annotations=[])>",
+      "image_path": ""
+    },
+    {
+      "id": "image-9",
+      "caption": "<bound method FloatingItem.caption_text of PictureItem(self_ref='#/pictures/8', parent=RefItem(cref='#/body'), children=[RefItem(cref='#/texts/427')], content_layer=<ContentLayer.BODY: 'body'>, meta=None, label=<DocItemLabel.PICTURE: 'picture'>, prov=[ProvenanceItem(page_no=28, bbox=BoundingBox(l=419.40704345703125, t=156.34469604492188, r=492.5380859375, b=92.650146484375, coord_origin=<CoordOrigin.BOTTOMLEFT: 'BOTTOMLEFT'>), charspan=(0, 0))], source=[], comments=[], captions=[], references=[], footnotes=[], image=None, annotations=[])>",
+      "image_path": ""
+    },
+    {
+      "id": "image-10",
+      "caption": "<bound method FloatingItem.caption_text of PictureItem(self_ref='#/pictures/9', parent=RefItem(cref='#/body'), children=[RefItem(cref='#/texts/448'), RefItem(cref='#/texts/449'), RefItem(cref='#/texts/450'), RefItem(cref='#/texts/451'), RefItem(cref='#/texts/452'), RefItem(cref='#/texts/453'), RefItem(cref='#/texts/454'), RefItem(cref='#/texts/455'), RefItem(cref='#/texts/456'), RefItem(cref='#/texts/457')], content_layer=<ContentLayer.BODY: 'body'>, meta=None, label=<DocItemLabel.PICTURE: 'picture'>, prov=[ProvenanceItem(page_no=29, bbox=BoundingBox(l=37.69044876098633, t=594.421516418457, r=459.4122009277344, b=414.562255859375, coord_origin=<CoordOrigin.BOTTOMLEFT: 'BOTTOMLEFT'>), charspan=(0, 0))], source=[], comments=[], captions=[], references=[], footnotes=[], image=None, annotations=[])>",
+      "image_path": ""
+    }
+  ]
+}
